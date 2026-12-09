@@ -23,6 +23,7 @@ Four integrated modules ship in one package:
 | IPM / ZPM Package | Yes | `module.xml` packages `CrunchCo.PKG` and configures the `/api/crunchco/v1` CSP REST dispatch class (`CrunchCo.API.Rest`). |
 | Docker / Podman Setup | Yes | `docker-compose.yml` runs native ARM64/AMD64 `supplychainorchestrator-community:2026.1-1.7.3`, `webgateway:2026.1`, and the Command UI container. Verified live on IRIS 2026.1 (`0` compile errors across all 8 ObjectScript classes). |
 | Online Interactive Demo | Yes | Hosted at https://khanglvm.github.io/crunchco-holiday-command/ using verified SCO 2026.1 outputs plus live browser Open-Meteo Harrisburg weather sync. |
+| Demo Video (under 5 min) | Yes | 32-second 1080p walkthrough at [docs/demo-walkthrough.mp4](https://khanglvm.github.io/crunchco-holiday-command/demo-walkthrough.mp4) showing all four live SCO-connected workflows. |
 | InterSystems Community Article | Yes | Full technical walkthrough included in [docs/COMMUNITY_ARTICLE.md](docs/COMMUNITY_ARTICLE.md). |
 
 ## Screenshots
