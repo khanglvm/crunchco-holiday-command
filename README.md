@@ -2,29 +2,56 @@
 
 ## TL;DR
 
-CrunchCo Holiday Command is an open-source supply chain operations suite for InterSystems Supply Chain Orchestrator (SCO) Community Edition (`2026.1-1.7.3`). It gives CrunchCo Distribution (`LOC-WARE-001`, Harrisburg, PA) a single Monday-morning tool to triage expiring gift-basket stock, rank late suppliers, and alert warehouse staff before winter storm humidity ruins baked goods.
+CrunchCo Holiday Command is an open-source supply chain operations suite for InterSystems Supply Chain Orchestrator (SCO) Community Edition (`2026.1-1.7.3`). It gives Sam at CrunchCo Distribution (`LOC-WARE-001`, Harrisburg, PA) one Monday-morning workspace to triage expiring gift-basket stock, rank late suppliers, and trigger warehouse humidity alerts before winter storm moisture ruins baked goods.
 
-**Live Interactive Demo (GitHub Pages):** https://khanglvm.github.io/crunchco-holiday-command/
+Live interactive demo: https://khanglvm.github.io/crunchco-holiday-command/
 
-Four integrated modules ship in one package:
+Demo video (32 seconds, 1080p): https://khanglvm.github.io/crunchco-holiday-command/demo-walkthrough.mp4
 
-1. **Supplier Performance Cube and Business KPIs**: `CrunchCo.Analytics.Cube.SupplierOTDCube` (built over `1,777` `SC_Data.SupplyShipment` facts) plus two native SCO Business KPIs (`CrunchCoSupplierOTDPct` and `CrunchCoSupplierLateShipments`). Overall on-time delivery sits at `59.6%` (`994/1,667` delivered), with North Pole Confections worst at `55.6%` and Cocoa Ridge Chocolatiers best at `67.0%`.
-2. **Next-Expiring Shippable Lot FEFO REST API**: Native InterSystems IRIS `%CSP.REST` service at `/api/crunchco/v1/inventory/next-expiring/:productId` backed by `CrunchCo.Util.FefoUtil`. It skips expired stock (`5,091` units across `8` lots) and short-shelf lots expiring within `21` days (`54` lots), returning the next shippable lot and the gift baskets in `BOM.csv` that depend on it.
-3. **Harrisburg Warehouse Humidity Pipeline and SCO Issues**: InterSystems Interoperability File Business Service (`CrunchCo.Integration.BS.HumidityService`), BPL Business Process (`CrunchCo.Integration.BP.HumidityProcess`), `WarehouseHumidityCube` (`72` facts), `WarehouseHumidityRisk` Business KPI (`13` critical storm hours), and live Open-Meteo Harrisburg (`40.2641, -76.7954`) sync. Readings at or above `65% RH` automatically raise native SCO Issues.
-4. **Monday-Morning Warehouse Command UI**: Zero-dependency dashboard wired directly to live SCO endpoints (with an automatic standalone CSV fallback and a static GitHub Pages interactive mode). Displays expiring stock (`56.7%`), late sales orders (`2,665`), supplier OTD (`59.6%`), gift basket revenue (`$361,968`), live FEFO lot lookup, and one-click issue resolution.
+Four modules run together in one IPM package:
 
-![CrunchCo Holiday Command - Monday Briefing and SCO Issues](docs/screenshot-command.png)
+1. Supplier Performance Cube and Business KPIs: `CrunchCo.Analytics.Cube.SupplierOTDCube` (1,777 `SC_Data.SupplyShipment` facts) and two SCO Business KPIs (`CrunchCoSupplierOTDPct` and `CrunchCoSupplierLateShipments`). Overall on-time delivery is `59.6%` (`994/1,667` delivered), with North Pole Confections lowest at `55.6%` and Cocoa Ridge Chocolatiers highest at `67.0%`.
+2. Next-Expiring Shippable Lot FEFO REST API: Native InterSystems IRIS `%CSP.REST` endpoint at `/api/crunchco/v1/inventory/next-expiring/:productId` backed by `CrunchCo.Util.FefoUtil`. It skips expired stock (`5,091` units across `8` lots) and short-shelf lots expiring within `21` days (`54` lots), then returns the next shippable lot and the dependent gift baskets from `BOM.csv`.
+3. Harrisburg Warehouse Humidity Pipeline and SCO Issues: InterSystems Interoperability File Business Service (`CrunchCo.Integration.BS.HumidityService`), BPL Business Process (`CrunchCo.Integration.BP.HumidityProcess`), `WarehouseHumidityCube` (`72` facts), `WarehouseHumidityRisk` Business KPI (`13` critical storm hours), and live Open-Meteo Harrisburg (`40.2641, -76.7954`) sync. Readings at or above `65% RH` raise native SCO Issues.
+4. Monday-Morning Warehouse Command UI: Zero-dependency dashboard connected to live SCO endpoints, with an automatic standalone CSV fallback and a static GitHub Pages mode. It shows expiring stock (`56.7%`), late sales orders (`2,665`), supplier OTD (`59.6%`), gift basket revenue (`$361,968`), live FEFO lot lookup, and issue triage.
+
+![CrunchCo Holiday Command: Monday Briefing and SCO Issues](docs/screenshot-command.png)
 
 ## Bonus Table
 
-| Bonus Category | Claimed | Implementation Details |
+Official InterSystems Holiday Rush Supply Chain Technology Bonus claims (only verified, implemented items are marked with `+`; unused bonus categories are left unclaimed):
+
+| Bonus Title | Proof | Added |
 | --- | --- | --- |
-| Custom Input Dataset | Yes | `scripts/generate_storm_dataset.py` builds `bonus-dataset/warehouseHumidityStorm72h.csv` (72-hour Harrisburg coastal moisture surge peaking at `84.0% RH`, `13` critical hours) and `bonus-dataset/warehouseHumidityLiveOpenMeteo.csv` (real Harrisburg Open-Meteo telemetry). |
-| IPM / ZPM Package | Yes | `module.xml` packages `CrunchCo.PKG` and configures the `/api/crunchco/v1` CSP REST dispatch class (`CrunchCo.API.Rest`). |
-| Docker / Podman Setup | Yes | `docker-compose.yml` runs native ARM64/AMD64 `supplychainorchestrator-community:2026.1-1.7.3`, `webgateway:2026.1`, and the Command UI container. Verified live on IRIS 2026.1 (`0` compile errors across all 8 ObjectScript classes). |
-| Online Interactive Demo | Yes | Hosted at https://khanglvm.github.io/crunchco-holiday-command/ using verified SCO 2026.1 outputs plus live browser Open-Meteo Harrisburg weather sync. |
-| Demo Video (under 5 min) | Yes | 32-second 1080p walkthrough at [docs/demo-walkthrough.mp4](https://khanglvm.github.io/crunchco-holiday-command/demo-walkthrough.mp4) showing all four live SCO-connected workflows. |
-| InterSystems Community Article | Yes | Full technical walkthrough included in [docs/COMMUNITY_ARTICLE.md](docs/COMMUNITY_ARTICLE.md). |
+| Build Your Own Dataset | `scripts/generate_storm_dataset.py` builds `bonus-dataset/warehouseHumidityStorm72h.csv` (72-hour Harrisburg coastal moisture surge peaking at `84.0% RH`, `13` critical hours) and `bonus-dataset/warehouseHumidityLiveOpenMeteo.csv` (real Harrisburg Open-Meteo telemetry), ingested into `CrunchCo.Data.WarehouseHumidity` (`src/CrunchCo/Data/WarehouseHumidity.cls:1-40`) via `CrunchCo.Integration.BS.HumidityService` (`src/CrunchCo/Integration/BS/HumidityService.cls:1-44`). | + |
+| Business Intelligence Visualization | Not claimed (requires Power BI or Tableau; dashboard is built in HTML/JS over SCO REST and DeepSee KPIs). | |
+| Embedded Python | Not claimed (IRIS backend classes are pure ObjectScript; Python is used externally for bootstrap, dataset generation, and standalone fallback). | |
+| Docker Container Usage | `docker-compose.yml` (`lines 1-46`) runs `supplychainorchestrator-community:2026.1-1.7.3`, `webgateway:2026.1`, and `command-ui`, bootstrapped by `scripts/bootstrap_sco.py` (`lines 1-136`). Verified live on IRIS 2026.1 with 0 compile errors across all 8 ObjectScript classes. | + |
+| IPM Package Deployment | `module.xml` (`lines 1-22`) packages `CrunchCo.PKG` and configures `/api/crunchco/v1` (`CrunchCo.API.Rest`). Install inside IRIS (`SC` namespace) via `zpm "load /opt/crunchco"`, then verify `GET /api/crunchco/v1/health` returns `{"status":"ok","namespace":"SC"}`. | + |
+| Online Demo | Live at https://khanglvm.github.io/crunchco-holiday-command/ (no login required; serves verified SCO 2026.1 outputs plus live browser Open-Meteo Harrisburg weather sync). | + |
+| Implement an InterSystems Community Idea | Not claimed. | |
+| Find a Bug in Supply Chain Orchestrator | Not claimed. | |
+| Complete the Survey | Pending contest survey submission. | |
+| First Article on Developer Community | Draft prepared at `docs/COMMUNITY_ARTICLE.md`; pending publication on `community.intersystems.com`. | |
+| Second Article on Developer Community | Not claimed. | |
+| Video | 32-second 1080p walkthrough of Sam's Monday-morning workflow at https://khanglvm.github.io/crunchco-holiday-command/demo-walkthrough.mp4 (`docs/demo-walkthrough.mp4`). | + |
+
+## InterSystems IRIS and SCO technology inventory
+
+Every InterSystems IRIS and SCO feature listed below is implemented directly in this repository:
+
+| InterSystems Technology | Verified Implementation | File and Line Evidence |
+| --- | --- | --- |
+| InterSystems SCO Community Edition `2026.1-1.7.3` + Web Gateway | Containerized SCO runtime (`SC` namespace) paired with `webgateway:2026.1` | `docker-compose.yml:1-29`, `webgateway/CSP.ini`, `webgateway/CSP.conf` |
+| DeepSee Analytics Cubes (`%DeepSee.CubeDefinition`) | `SupplierOTDCube` over `SC.Data.SupplyShipment` (1,777 facts, `rangeExpression` lateness buckets, Year/Month/Day time hierarchy) and `WarehouseHumidityCube` over `CrunchCo.Data.WarehouseHumidity` (72 facts, Normal/Elevated/Critical bands) | `src/CrunchCo/Analytics/Cube/SupplierOTDCube.cls:1-74`, `src/CrunchCo/Analytics/Cube/WarehouseHumidityCube.cls:1-46` |
+| SCO Business KPIs (`/api/SC/scbi/v1/kpi/definitions`) | Three active DeepSee Business KPI definitions (`CrunchCoSupplierLateShipments`, `CrunchCoSupplierOTDPct`, `WarehouseHumidityRisk`) registered via REST | `kpis/sco-kpis.json:1-79`, `scripts/bootstrap_sco.py:94-104` |
+| IRIS REST API (`%CSP.REST`) | Seven JSON routes under `/api/crunchco/v1` (`/health`, `/inventory/next-expiring/:productId`, `/inventory/fefo-matrix`, `/suppliers/performance`, `/humidity/latest`, `/humidity/ingest`, `/dashboard/summary`) with CORS enabled | `src/CrunchCo/API/Rest.cls:1-187`, `module.xml:11-19` |
+| IRIS SQL (`%SQL.Statement` and Embedded `&sql`) | Parameterized FEFO lot query ordered by `expirationDate`, supplier OTD aggregation over `SC_Data.SupplyShipment`, and revenue/expiration summaries over `SC_Data.ProductInventory` and `SC_Data.SalesOrderLine` | `src/CrunchCo/Util/FefoUtil.cls:33,49,64-75`, `src/CrunchCo/API/Rest.cls:46-48,61-67,91-93,149-162` |
+| IRIS Persistent Classes (`%Persistent`, `%JSON.Adaptor`) | `CrunchCo.Data.WarehouseHumidity` with unique `uidIndex`, composite `locTimeIndex`, and `%OnBeforeSave` risk classification (`Normal`, `Elevated`, `Critical`) | `src/CrunchCo/Data/WarehouseHumidity.cls:1-40` |
+| InterSystems Interoperability (`Ens.BusinessService`, `Ens.BusinessProcessBPL`, `Ens.Request`) | `HumidityService` (`EnsLib.File.InboundAdapter`, `DeleteFromServer = 0`) parses CSV drops into `HumidityRequest` messages and invokes `HumidityProcess` BPL with fault handling | `src/CrunchCo/Integration/BS/HumidityService.cls:1-44`, `src/CrunchCo/Integration/BP/HumidityProcess.cls:1-46`, `src/CrunchCo/Integration/Message/HumidityRequest.cls:1-19` |
+| Native SCO Issue Management (`SC.Core.Data.Internal.Issue`) | Automatic Priority 1 (`>= 75% RH`) and Priority 2 (`65-74.9% RH`) SCO Issue creation tied to `WarehouseHumidityRisk` and `LOC-WARE-001` | `src/CrunchCo/Util/FefoUtil.cls:130-153`, `src/CrunchCo/Integration/BP/HumidityProcess.cls:23-29`, `src/CrunchCo/API/Rest.cls:132-136` |
+| ObjectScript Package Manager (IPM / ZPM) | Module descriptor packaging `CrunchCo.PKG` and `/api/crunchco/v1` CSP dispatch | `module.xml:1-22` |
+| Atelier REST API (`/api/atelier/v1/SC`) | Automated upload and compilation of all 8 `.cls` files during container bootstrap | `scripts/bootstrap_sco.py:64-93` |
 
 ## Screenshots
 
