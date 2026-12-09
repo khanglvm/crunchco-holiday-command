@@ -1,0 +1,79 @@
+[
+  {
+    "name": "CrunchCoSupplierLateShipments",
+    "label": "Late Supply Shipments by Supplier",
+    "description": "Count of delivered supply shipments arriving past committed delivery date across CrunchCo suppliers",
+    "type": "DeepSee",
+    "baseObject": "SupplyShipment",
+    "status": "Active",
+    "watchingThreshold": 100,
+    "warningThreshold": 120,
+    "issueKpi": true,
+    "defaultIssueSeverity": 2,
+    "deepseeKpiSpec": {
+      "namespace": "SC",
+      "cube": "SupplierOTDCube",
+      "kpiMeasure": "%COUNT",
+      "valueType": "raw",
+      "kpiConditions": [
+        "[onTimeFlag].[H1].[flag].&[Late]"
+      ],
+      "kpiDimensions": [
+        { "name": "supplierId", "label": "Supplier ID", "cubeDimension": "[supplier].[H1].[supplierId]" },
+        { "name": "supplierName", "label": "Supplier Name", "cubeDimension": "[supplier].[H1].[supplierName]" },
+        { "name": "carrier", "label": "Carrier", "cubeDimension": "[carrier].[H1].[carrierId]" }
+      ]
+    }
+  },
+  {
+    "name": "CrunchCoSupplierOTDPct",
+    "label": "Supplier On-Time Delivery Rate",
+    "description": "Percentage of delivered supply shipments arriving on or before committed delivery date",
+    "type": "DeepSee",
+    "baseObject": "SupplyShipment",
+    "status": "Active",
+    "watchingThreshold": 75,
+    "warningThreshold": 65,
+    "issueKpi": false,
+    "deepseeKpiSpec": {
+      "namespace": "SC",
+      "cube": "SupplierOTDCube",
+      "kpiMeasure": "%COUNT",
+      "valueType": "percentage",
+      "kpiConditions": [
+        "[onTimeFlag].[H1].[flag].&[OnTime]"
+      ],
+      "baseConditions": [
+        "[shipmentStatus].[H1].[status].&[Delivered]"
+      ],
+      "kpiDimensions": [
+        { "name": "supplierId", "label": "Supplier ID", "cubeDimension": "[supplier].[H1].[supplierId]" },
+        { "name": "supplierName", "label": "Supplier Name", "cubeDimension": "[supplier].[H1].[supplierName]" }
+      ]
+    }
+  },
+  {
+    "name": "WarehouseHumidityRisk",
+    "label": "Harrisburg Warehouse Humidity Alerts",
+    "description": "Count of Harrisburg warehouse telemetry readings at or above 75 percent critical relative humidity",
+    "type": "DeepSee",
+    "baseObject": "Location",
+    "status": "Active",
+    "watchingThreshold": 1,
+    "warningThreshold": 3,
+    "issueKpi": true,
+    "defaultIssueSeverity": 1,
+    "deepseeKpiSpec": {
+      "namespace": "SC",
+      "cube": "WarehouseHumidityCube",
+      "kpiMeasure": "%COUNT",
+      "valueType": "raw",
+      "kpiConditions": [
+        "[humidityRisk].[H1].[band].&[Critical]"
+      ],
+      "kpiDimensions": [
+        { "name": "locationId", "label": "Warehouse Location", "cubeDimension": "[location].[H1].[locationId]" }
+      ]
+    }
+  }
+]

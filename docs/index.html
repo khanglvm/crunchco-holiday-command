@@ -1,0 +1,991 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CrunchCo Holiday Command | InterSystems SCO</title>
+  <style>
+    :root {
+      --bg: #f6f4ee;
+      --surface: #ffffff;
+      --surface-alt: #efece3;
+      --ink: #18181b;
+      --muted: #52525b;
+      --border: #ddd9cd;
+      --accent: #9a3412;
+      --accent-soft: #fff7ed;
+      --ok: #166534;
+      --ok-bg: #f0fdf4;
+      --warn: #b45309;
+      --warn-bg: #fffbeb;
+      --crit: #b91c1c;
+      --crit-bg: #fef2f2;
+      --radius: 6px;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 15px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .shell {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 24px 20px 56px;
+    }
+
+    header.topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      padding-bottom: 18px;
+      border-bottom: 2px solid var(--ink);
+      margin-bottom: 22px;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 24px;
+      letter-spacing: -0.02em;
+      font-weight: 700;
+    }
+
+    .brand p {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .meta-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 12px;
+      border: 1px solid #bbf7d0;
+      border-radius: 999px;
+      background: var(--ok-bg);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ok);
+    }
+
+    .pill.offline {
+      border-color: #fde68a;
+      background: var(--warn-bg);
+      color: var(--warn);
+    }
+
+    .btn {
+      appearance: none;
+      border: 1px solid var(--ink);
+      background: var(--ink);
+      color: #ffffff;
+      padding: 7px 14px;
+      border-radius: var(--radius);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn:hover { background: #27272a; }
+    .btn:disabled { opacity: 0.55; cursor: wait; }
+
+    .btn-ghost {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+
+    .btn-ghost:hover { background: var(--surface-alt); }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    @media (max-width: 900px) {
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 520px) {
+      .kpi-grid { grid-template-columns: 1fr; }
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      border-top: 3px solid var(--ink);
+    }
+
+    .kpi-card.crit { border-top-color: var(--crit); }
+    .kpi-card.warn { border-top-color: var(--warn); }
+    .kpi-card.ok { border-top-color: var(--ok); }
+
+    .kpi-label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .kpi-value {
+      margin: 6px 0 4px;
+      font-family: var(--mono);
+      font-size: 28px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.02em;
+    }
+
+    .kpi-sub {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Accessible single-row scrollable tablist */
+    .tablist {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: inline proximity;
+      gap: 4px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+
+    .tablist button[role="tab"] {
+      position: relative;
+      flex: none;
+      scroll-snap-align: start;
+      appearance: none;
+      background: transparent;
+      border: 0;
+      padding: 10px 16px 12px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+    }
+
+    .tablist button[role="tab"][aria-selected="true"] {
+      color: var(--accent);
+    }
+
+    .tablist button[role="tab"][aria-selected="true"]::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      border-block-end: 3px solid var(--accent);
+    }
+
+    .tablist button[role="tab"]:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: -2px;
+    }
+
+    /* Keep hidden="until-found" panel shells unstyled; put spacing on .panel-inner */
+    .panels { display: grid; }
+    .panels > [role="tabpanel"] { grid-area: 1 / 1; }
+    .panel-inner { padding-top: 4px; }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    @media (max-width: 920px) {
+      .two-col { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 18px;
+    }
+
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .badge.crit { background: var(--crit-bg); color: var(--crit); border: 1px solid #fecaca; }
+    .badge.warn { background: var(--warn-bg); color: var(--warn); border: 1px solid #fde68a; }
+    .badge.ok { background: var(--ok-bg); color: var(--ok); border: 1px solid #bbf7d0; }
+    .badge.closed { background: var(--surface-alt); color: var(--muted); border: 1px solid var(--border); }
+
+    .issue-item {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      margin-bottom: 10px;
+      background: #fdfcf9;
+    }
+
+    .issue-item.resolved { opacity: 0.6; }
+
+    .issue-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 6px;
+      flex-wrap: nowrap;
+    }
+
+    .issue-head > div:first-child {
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .issue-head button {
+      flex-shrink: 0;
+    }
+
+    .issue-uid {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .issue-desc { margin: 0 0 8px; font-size: 14px; }
+    .issue-action { margin: 0; font-size: 13px; color: var(--muted); }
+
+    /* Responsive tables per modern-web-guidance */
+    .table-wrapper {
+      overflow: auto;
+      max-inline-size: 100%;
+      max-block-size: min(520px, 72vh);
+      container-type: inline-size;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      font-size: 13px;
+    }
+
+    caption {
+      text-align: left;
+      font-weight: 700;
+      padding: 10px 14px;
+      background: var(--surface-alt);
+      border-bottom: 1px solid var(--border);
+      font-size: 13px;
+    }
+
+    thead {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 2;
+      background: var(--surface-alt);
+    }
+
+    th, td {
+      padding: 10px 12px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: middle;
+    }
+
+    thead th {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    tbody th {
+      position: sticky;
+      inset-inline-start: 0;
+      background: var(--surface);
+      font-weight: 600;
+      z-index: 1;
+    }
+
+    .num {
+      font-family: var(--mono);
+      font-variant-numeric: tabular-nums;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    @container (width < 600px) {
+      table, thead, tbody, tr, th, td { display: block; }
+      thead { display: none; }
+      tr {
+        margin-block-end: 12px;
+        border-bottom: 2px solid var(--border);
+        background: var(--surface);
+      }
+      tbody th {
+        position: sticky;
+        inset-block-start: 0;
+        z-index: 2;
+        background: var(--surface-alt);
+      }
+      td {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        text-align: right;
+      }
+      td::before {
+        content: attr(data-label) ": ";
+        font-weight: 600;
+        color: var(--muted);
+        text-align: left;
+      }
+    }
+
+    .bar-row {
+      margin-bottom: 10px;
+    }
+
+    .bar-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      margin-bottom: 4px;
+    }
+
+    .bar-track {
+      height: 10px;
+      background: var(--surface-alt);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      background: var(--accent);
+      border-radius: 4px;
+    }
+
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: flex-end;
+      margin-bottom: 16px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .field select, .field input {
+      padding: 7px 10px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      font-size: 14px;
+      font-family: var(--sans);
+      color: var(--ink);
+    }
+
+    .lot-callout {
+      border: 1px solid #bbf7d0;
+      background: var(--ok-bg);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      margin-bottom: 16px;
+    }
+
+    .lot-callout.empty {
+      border-color: #fecaca;
+      background: var(--crit-bg);
+    }
+
+    .lot-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    @media (max-width: 700px) {
+      .lot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    .lot-kv span {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .lot-kv strong {
+      font-family: var(--mono);
+      font-size: 15px;
+    }
+
+    .chart-box {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    .api-preview {
+      margin-top: 12px;
+      background: #18181b;
+      color: #f4f4f5;
+      padding: 12px 14px;
+      border-radius: var(--radius);
+      font-family: var(--mono);
+      font-size: 12px;
+      overflow-x: auto;
+      white-space: pre;
+    }
+
+    .status-toast {
+      font-size: 13px;
+      color: var(--ok);
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <h1>CrunchCo Holiday Command</h1>
+        <p>Warehouse Operations Center | Harrisburg, PA (LOC-WARE-001) | Snapshot As Of 2026-12-11</p>
+      </div>
+      <div class="meta-controls">
+        <span id="mode-pill" class="pill offline"><span id="mode-text">Connecting...</span></span>
+        <button id="sync-weather-btn" type="button" class="btn">Pull Live Harrisburg Weather</button>
+      </div>
+    </header>
+
+    <section class="kpi-grid" aria-label="Monday morning warehouse KPIs">
+      <div class="kpi-card crit">
+        <div class="kpi-label">Expiring or Expired Stock</div>
+        <div class="kpi-value" id="kpi-exp-pct">--%</div>
+        <div class="kpi-sub" id="kpi-exp-sub">Loading inventory lots...</div>
+      </div>
+      <div class="kpi-card warn">
+        <div class="kpi-label">Late Sales Orders</div>
+        <div class="kpi-value" id="kpi-late-so">--</div>
+        <div class="kpi-sub" id="kpi-late-so-sub">Loading retail orders...</div>
+      </div>
+      <div class="kpi-card warn">
+        <div class="kpi-label">Supplier On-Time Delivery</div>
+        <div class="kpi-value" id="kpi-otd">--%</div>
+        <div class="kpi-sub" id="kpi-otd-sub">Loading supply shipments...</div>
+      </div>
+      <div class="kpi-card crit">
+        <div class="kpi-label">Peak Forecast Humidity</div>
+        <div class="kpi-value" id="kpi-hum">--%</div>
+        <div class="kpi-sub" id="kpi-hum-sub">Harrisburg PA (65% soft-goods limit)</div>
+      </div>
+    </section>
+
+    <div class="tabs">
+      <div class="tablist" role="tablist" aria-label="Warehouse command views">
+        <button type="button" role="tab" id="tab-briefing" aria-selected="true" tabindex="0">Monday Briefing and Issues</button>
+        <button type="button" role="tab" id="tab-fefo" aria-selected="false" tabindex="-1">FEFO Next-Expiring Lot API</button>
+        <button type="button" role="tab" id="tab-suppliers" aria-selected="false" tabindex="-1">Supplier Performance KPI</button>
+        <button type="button" role="tab" id="tab-humidity" aria-selected="false" tabindex="-1">Humidity Alerts and Forecast</button>
+      </div>
+
+      <div class="panels">
+        <div role="tabpanel" id="panel-briefing" aria-labelledby="tab-briefing">
+          <div class="panel-inner two-col">
+            <div class="card">
+              <h2>Active SCO Issues Queue (<span id="open-issues-count">0</span> Open)</h2>
+              <div id="issues-list">Loading issues...</div>
+            </div>
+            <div class="card">
+              <h2>Total Revenue by Gift Basket</h2>
+              <div id="revenue-bars">Loading basket revenue...</div>
+            </div>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="panel-fefo" aria-labelledby="tab-fefo" hidden="until-found">
+          <div class="panel-inner">
+            <div class="card">
+              <h2>Next-Expiring Shippable Lot Lookup (FEFO)</h2>
+              <div class="controls-row">
+                <div class="field">
+                  <label for="fefo-sku">Ingredient or Product</label>
+                  <select id="fefo-sku"></select>
+                </div>
+                <div class="field">
+                  <label for="fefo-days">Minimum Shelf Life (Days)</label>
+                  <input id="fefo-days" type="number" min="1" max="180" value="21" style="width:110px">
+                </div>
+                <div class="field">
+                  <label for="fefo-asof">Snapshot Date</label>
+                  <input id="fefo-asof" type="date" value="2026-12-11">
+                </div>
+                <button id="fefo-query-btn" type="button" class="btn">Run FEFO API</button>
+              </div>
+              <div id="fefo-result">Select an item to query the FEFO REST endpoint.</div>
+              <div class="api-preview" id="fefo-json"></div>
+            </div>
+
+            <div class="card">
+              <div tabindex="0" role="region" aria-labelledby="fefo-matrix-caption" class="table-wrapper">
+                <table>
+                  <caption id="fefo-matrix-caption">Warehouse FEFO Readiness Matrix (LOC-WARE-001)</caption>
+                  <thead>
+                    <tr>
+                      <th>Product</th>
+                      <th>Next Shippable Lot</th>
+                      <th class="num">Expires</th>
+                      <th class="num">Shippable Qty</th>
+                      <th class="num">Too Soon (&lt;21d)</th>
+                      <th class="num">Expired Qty</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody id="fefo-matrix-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="panel-suppliers" aria-labelledby="tab-suppliers" hidden="until-found">
+          <div class="panel-inner">
+            <div class="card">
+              <div tabindex="0" role="region" aria-labelledby="supplier-table-caption" class="table-wrapper">
+                <table>
+                  <caption id="supplier-table-caption">Supplier On-Time Delivery Scorecard (SupplierOTDCube / CrunchCoSupplierOTDPct)</caption>
+                  <thead>
+                    <tr>
+                      <th>Supplier</th>
+                      <th class="num">Delivered</th>
+                      <th class="num">Late</th>
+                      <th class="num">On-Time Rate</th>
+                      <th class="num">Avg Hours Late</th>
+                      <th class="num">In Transit</th>
+                      <th class="num">PO Spend</th>
+                      <th>Risk Band</th>
+                    </tr>
+                  </thead>
+                  <tbody id="supplier-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="panel-humidity" aria-labelledby="tab-humidity" hidden="until-found">
+          <div class="panel-inner">
+            <div class="card">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px;">
+                <h2 style="margin:0;">Harrisburg, PA 72-Hour Storm Humidity Profile (LOC-WARE-001)</h2>
+                <span id="weather-toast" class="status-toast"></span>
+              </div>
+              <p style="margin:0 0 12px;color:var(--muted);font-size:13px;">
+                Thresholds: 65% RH Elevated (cookies and gingerbread absorb ambient moisture), 75% RH Critical (auto-creates Priority 1 SCO Issue).
+              </p>
+              <div class="chart-box" id="humidity-chart"></div>
+            </div>
+            <div class="card">
+              <div tabindex="0" role="region" aria-labelledby="humidity-table-caption" class="table-wrapper">
+                <table>
+                  <caption id="humidity-table-caption">Recent Humidity Observations (Live Open-Meteo and Bonus Storm Feed)</caption>
+                  <thead>
+                    <tr>
+                      <th>Timestamp</th>
+                      <th class="num">Relative Humidity</th>
+                      <th class="num">Temp (C)</th>
+                      <th class="num">Dew Point (C)</th>
+                      <th>Risk</th>
+                      <th>Source</th>
+                    </tr>
+                  </thead>
+                  <tbody id="humidity-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script>
+// Static GitHub Pages interactive mode: serves verified InterSystems SCO 2026.1-1.7.3 snapshot + live Open-Meteo Harrisburg weather
+(function() {
+  const realFetch = window.fetch.bind(window);
+  let bundlePromise = null;
+  function getBundle() {
+    if (!bundlePromise) bundlePromise = realFetch("./demo-data.json").then(r => r.json());
+    return bundlePromise;
+  }
+  function jsonResp(obj) {
+    return new Response(JSON.stringify(obj), { status: 200, headers: { "Content-Type": "application/json" } });
+  }
+  window.fetch = async function(input, init) {
+    const url = typeof input === "string" ? input : input.url;
+    if (!url.startsWith("/api/")) return realFetch(input, init);
+    const b = await getBundle();
+    if (url.startsWith("/api/dashboard/summary")) {
+      return jsonResp(b.summary);
+    }
+    if (url.startsWith("/api/inventory/next-expiring/")) {
+      const m = url.match(/\/api\/inventory\/next-expiring\/([^?]+)/);
+      const pid = decodeURIComponent(m ? m[1] : "PART002");
+      return jsonResp(b.fefoByProduct[pid] || { status: "NO_SHIPPABLE_STOCK", productId: pid, productName: pid, skippedLots: [], summary: { shippableLots: 0, shippableQuantity: 0, tooSoonLots: 0, tooSoonQuantity: 0, expiredLots: 0, expiredQuantity: 0 } });
+    }
+    if (url.startsWith("/api/issues/") && url.endsWith("/resolve")) {
+      const uid = decodeURIComponent(url.slice("/api/issues/".length, -"/resolve".length));
+      const iss = (b.summary.issues || []).find(i => i.uid === uid);
+      if (iss) iss.status = "closed";
+      return jsonResp({ ok: true, issue: iss || null });
+    }
+    if (url === "/api/humidity/sync-live") {
+      const om = await realFetch("https://api.open-meteo.com/v1/forecast?latitude=40.26407&longitude=-76.79541&current=relative_humidity_2m,temperature_2m,dew_point_2m&timezone=America%2FNew_York").then(r => r.json());
+      const cur = om.current || {};
+      const rh = Math.round((cur.relative_humidity_2m || 0) * 10) / 10;
+      const tc = Math.round((cur.temperature_2m || 0) * 10) / 10;
+      const dc = Math.round((cur.dew_point_2m || 0) * 10) / 10;
+      const ts = String(cur.time || "").replace("T", " ") + ":00";
+      const reading = { uid: "LIVE-OM", locationId: "LOC-WARE-001", observedAt: ts, relativeHumidityPct: rh, temperatureC: tc, dewPointC: dc, riskStatus: rh >= 75 ? "Critical" : (rh >= 65 ? "Elevated" : "Normal"), source: "Open-Meteo Live Current (Harrisburg PA)" };
+      b.summary.humidityLiveSeries.unshift(reading);
+      b.summary.kpis.liveHarrisburgHumidityPct = rh;
+      b.summary.kpis.liveHarrisburgTempC = tc;
+      return jsonResp({ ok: true, reading });
+    }
+    return realFetch(input, init);
+  };
+})();
+</script>
+  <script>
+    const fmtInt = n => Number(n || 0).toLocaleString("en-US");
+    const fmtMoney = n => "$" + Number(n || 0).toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 0 });
+    let state = null;
+
+    // Accessible tabs with keyboard arrows and beforematch sync
+    const tablist = document.querySelector('[role="tablist"]');
+    const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
+    const panels = tabs.map(t => document.querySelector(`[aria-labelledby="${t.id}"]`));
+
+    function selectTab(index, moveFocus = false) {
+      tabs.forEach((tab, i) => {
+        const active = i === index;
+        tab.setAttribute("aria-selected", String(active));
+        tab.tabIndex = active ? 0 : -1;
+        if (active) {
+          panels[i].hidden = false;
+          tab.scrollIntoView({ block: "nearest", inline: "nearest" });
+          if (moveFocus) tab.focus();
+        } else {
+          panels[i].hidden = "until-found";
+        }
+      });
+    }
+
+    tabs.forEach((tab, i) => {
+      tab.addEventListener("click", () => selectTab(i, false));
+      tab.addEventListener("keydown", e => {
+        if (e.key === "ArrowRight") { e.preventDefault(); selectTab((i + 1) % tabs.length, true); }
+        else if (e.key === "ArrowLeft") { e.preventDefault(); selectTab((i - 1 + tabs.length) % tabs.length, true); }
+        else if (e.key === "Home") { e.preventDefault(); selectTab(0, true); }
+        else if (e.key === "End") { e.preventDefault(); selectTab(tabs.length - 1, true); }
+      });
+    });
+
+    panels.forEach((panel, i) => {
+      panel.addEventListener("beforematch", () => selectTab(i, false));
+    });
+
+    function esc(s) {
+      return String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[c]));
+    }
+
+    function renderHumidityChart(series) {
+      const box = document.getElementById("humidity-chart");
+      if (!series || !series.length) {
+        box.textContent = "No humidity observations loaded.";
+        return;
+      }
+      const W = 860, H = 220, padL = 44, padR = 16, padT = 16, padB = 30;
+      const plotW = W - padL - padR, plotH = H - padT - padB;
+      const minY = 35, maxY = 95;
+      const xFor = i => padL + (i / Math.max(1, series.length - 1)) * plotW;
+      const yFor = rh => padT + (1 - (Math.min(maxY, Math.max(minY, rh)) - minY) / (maxY - minY)) * plotH;
+
+      const pts = series.map((r, i) => `${xFor(i).toFixed(1)},${yFor(r.relativeHumidityPct).toFixed(1)}`).join(" ");
+      const areaPts = `${padL},${padT + plotH} ${pts} ${xFor(series.length - 1).toFixed(1)},${padT + plotH}`;
+      const y65 = yFor(65).toFixed(1);
+      const y75 = yFor(75).toFixed(1);
+
+      const peak = series.reduce((a, b) => (b.relativeHumidityPct > a.relativeHumidityPct ? b : a), series[0]);
+      const peakIdx = series.indexOf(peak);
+
+      box.innerHTML = `
+        <svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Harrisburg 72-hour warehouse humidity forecast peaking at ${peak.relativeHumidityPct}%">
+          <rect x="${padL}" y="${padT}" width="${plotW}" height="${(y75 - padT).toFixed(1)}" fill="#fef2f2"/>
+          <rect x="${padL}" y="${y75}" width="${plotW}" height="${(y65 - y75).toFixed(1)}" fill="#fffbeb"/>
+          <line x1="${padL}" y1="${y75}" x2="${W - padR}" y2="${y75}" stroke="#b91c1c" stroke-dasharray="4 4" stroke-width="1.2"/>
+          <line x1="${padL}" y1="${y65}" x2="${W - padR}" y2="${y65}" stroke="#b45309" stroke-dasharray="4 4" stroke-width="1.2"/>
+          <text x="${padL + 6}" y="${Number(y75) - 4}" fill="#b91c1c" font-size="11" font-family="monospace">75% Critical</text>
+          <text x="${padL + 6}" y="${Number(y65) - 4}" fill="#b45309" font-size="11" font-family="monospace">65% Elevated</text>
+          <polygon points="${areaPts}" fill="rgba(154,52,18,0.12)"/>
+          <polyline fill="none" stroke="#9a3412" stroke-width="2.2" points="${pts}"/>
+          <circle cx="${xFor(peakIdx).toFixed(1)}" cy="${yFor(peak.relativeHumidityPct).toFixed(1)}" r="4.5" fill="#b91c1c"/>
+          <text x="${Math.min(W - 140, xFor(peakIdx) + 8).toFixed(1)}" y="${Math.max(26, yFor(peak.relativeHumidityPct) - 6).toFixed(1)}" fill="#18181b" font-size="11" font-weight="700" font-family="monospace">Peak ${peak.relativeHumidityPct}%</text>
+          <text x="${padL}" y="${H - 8}" fill="#52525b" font-size="11" font-family="monospace">${esc(series[0].observedAt.slice(5, 16))}</text>
+          <text x="${W - padR - 95}" y="${H - 8}" fill="#52525b" font-size="11" font-family="monospace">${esc(series[series.length - 1].observedAt.slice(5, 16))}</text>
+          <text x="6" y="${padT + 8}" fill="#52525b" font-size="11" font-family="monospace">95%</text>
+          <text x="6" y="${padT + plotH}" fill="#52525b" font-size="11" font-family="monospace">35%</text>
+        </svg>
+      `;
+    }
+
+    function renderIssues(issues) {
+      const openCount = issues.filter(i => i.status === "open").length;
+      document.getElementById("open-issues-count").textContent = openCount;
+      const el = document.getElementById("issues-list");
+      el.innerHTML = issues.map(iss => {
+        const badgeCls = iss.status === "closed" ? "closed" : (iss.severity === 1 ? "crit" : "warn");
+        const label = iss.status === "closed" ? "Resolved" : `Severity ${iss.severity}`;
+        return `
+          <div class="issue-item ${iss.status === "closed" ? "resolved" : ""}">
+            <div class="issue-head">
+              <div>
+                <span class="badge ${badgeCls}">${esc(label)}</span>
+                <span class="issue-uid">${esc(iss.uid)} | ${esc(iss.triggerObjectId)}</span>
+              </div>
+              ${iss.status === "open" ? `<button type="button" class="btn btn-ghost" data-resolve="${esc(iss.uid)}">Mark Resolved</button>` : ""}
+            </div>
+            <p class="issue-desc">${esc(iss.description)}</p>
+            <p class="issue-action">Recommended action: ${esc(iss.recommendedAction || "Inspect impacted records in SCO.")}</p>
+          </div>
+        `;
+      }).join("");
+
+      el.querySelectorAll("[data-resolve]").forEach(btn => {
+        btn.addEventListener("click", async () => {
+          const uid = btn.getAttribute("data-resolve");
+          await fetch(`/api/issues/${encodeURIComponent(uid)}/resolve`, { method: "POST" });
+          await loadDashboard();
+        });
+      });
+    }
+
+    async function queryFefo() {
+      const sku = document.getElementById("fefo-sku").value;
+      const days = document.getElementById("fefo-days").value || 21;
+      const asOf = document.getElementById("fefo-asof").value || "2026-12-11";
+      const res = await fetch(`/api/inventory/next-expiring/${encodeURIComponent(sku)}?asOf=${encodeURIComponent(asOf)}&minShelfDays=${encodeURIComponent(days)}`);
+      const data = await res.json();
+
+      const box = document.getElementById("fefo-result");
+      const lot = data.nextExpiringShippableLot;
+      const baskets = (data.usedInBaskets || []).map(b => `${b.basketName} (${b.qtyPerBasket}/basket)`).join(", ") || "Finished good";
+
+      if (lot) {
+        box.innerHTML = `
+          <div class="lot-callout">
+            <span class="badge ok">Pick This Lot First (FEFO)</span>
+            <h3 style="margin:8px 0 4px;">${esc(data.productName)} (${esc(data.productId)})</h3>
+            <div style="font-size:13px;color:var(--muted);">Used in baskets: ${esc(baskets)}</div>
+            <div class="lot-grid">
+              <div class="lot-kv"><span>Lot ID</span><strong>${esc(lot.lotId.slice(0, 12))}</strong></div>
+              <div class="lot-kv"><span>Expiration Date</span><strong>${esc(lot.expirationDate)}</strong></div>
+              <div class="lot-kv"><span>Shelf Life Left</span><strong>${lot.daysRemaining} days</strong></div>
+              <div class="lot-kv"><span>Pickable Quantity</span><strong>${fmtInt(lot.quantity)} ${esc(lot.uom)}</strong></div>
+            </div>
+            <div style="margin-top:10px;font-size:13px;color:var(--muted);">
+              Skipped: ${data.summary.expiredLots} expired lots (${fmtInt(data.summary.expiredQuantity)} units) and ${data.summary.tooSoonLots} short-shelf lots expiring on or before ${esc(data.minShippableExpirationDate)} (${fmtInt(data.summary.tooSoonQuantity)} units).
+            </div>
+          </div>
+        `;
+      } else {
+        box.innerHTML = `
+          <div class="lot-callout empty">
+            <span class="badge crit">No Shippable Stock</span>
+            <h3 style="margin:8px 0 4px;">${esc(data.productName)} (${esc(data.productId)})</h3>
+            <p style="margin:4px 0 0;font-size:13px;">Zero lots meet the minimum ${data.minShelfDays}-day shelf window (after ${esc(data.minShippableExpirationDate)}). Expedite purchase orders immediately.</p>
+          </div>
+        `;
+      }
+      document.getElementById("fefo-json").textContent = `GET /api/crunchco/v1/inventory/next-expiring/${sku}?asOf=${asOf}&minShelfDays=${days}\n` + JSON.stringify(data, null, 2);
+    }
+
+    async function loadDashboard() {
+      const res = await fetch("/api/dashboard/summary?asOf=2026-12-11&minShelfDays=21");
+      state = await res.json();
+      const k = state.kpis;
+
+      const pill = document.getElementById("mode-pill");
+      pill.classList.toggle("offline", !state.scoConnected);
+      document.getElementById("mode-text").textContent = state.scoConnected
+        ? "InterSystems SCO Live (SC)"
+        : "CrunchCo Engine (SCO-Compatible Mode)";
+
+      document.getElementById("kpi-exp-pct").textContent = `${k.expiringOrExpiredInventoryPct}%`;
+      document.getElementById("kpi-exp-sub").textContent = `${fmtInt(k.atRiskUnits)} at-risk units across ${k.atRiskLots}/${k.totalLots} lots (${fmtInt(k.expiredOnlyUnits)} expired)`;
+
+      document.getElementById("kpi-late-so").textContent = fmtInt(k.lateSalesOrders);
+      document.getElementById("kpi-late-so-sub").textContent = `${fmtInt(k.openSalesOrders)} open of ${fmtInt(k.totalSalesOrders)} orders (${fmtMoney(k.totalSalesRevenue)} total)`;
+
+      document.getElementById("kpi-otd").textContent = `${k.overallSupplierOtdPct}%`;
+      document.getElementById("kpi-otd-sub").textContent = `${fmtInt(k.totalLateSupplyShipments)} late deliveries across 6 suppliers`;
+
+      document.getElementById("kpi-hum").textContent = `${k.peakStormHumidityPct ?? "--"}%`;
+      document.getElementById("kpi-hum-sub").textContent = k.liveHarrisburgHumidityPct
+        ? `Live Harrisburg PA now: ${k.liveHarrisburgHumidityPct}% RH (${k.liveHarrisburgTempC}C)`
+        : "Harrisburg PA winter storm watch";
+
+      renderIssues(state.issues);
+
+      // Revenue by product bars
+      const maxRev = Math.max(...state.revenueByProduct.map(p => p.revenue), 1);
+      document.getElementById("revenue-bars").innerHTML = state.revenueByProduct.map(p => `
+        <div class="bar-row">
+          <div class="bar-meta">
+            <span><strong>${esc(p.productName)}</strong> (${esc(p.productId)})</span>
+            <span class="num">${fmtMoney(p.revenue)} | ${fmtInt(p.units)} units</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:${(100 * p.revenue / maxRev).toFixed(1)}%"></div></div>
+        </div>
+      `).join("");
+
+      // Supplier table
+      document.getElementById("supplier-body").innerHTML = state.suppliers.map(s => {
+        const cls = s.riskBand === "Critical" ? "crit" : (s.riskBand === "Watch" ? "warn" : "ok");
+        return `
+          <tr>
+            <th>${esc(s.supplierName)} <span style="color:var(--muted);font-weight:400;">(${esc(s.supplierId)})</span></th>
+            <td class="num" data-label="Delivered">${fmtInt(s.deliveredCount)}</td>
+            <td class="num" data-label="Late">${fmtInt(s.lateCount)}</td>
+            <td class="num" data-label="On-Time Rate"><strong>${Number(s.onTimeDeliveryPct).toFixed(1)}%</strong></td>
+            <td class="num" data-label="Avg Hours Late">+${Number(s.avgHoursLate).toFixed(1)}h</td>
+            <td class="num" data-label="In Transit">${fmtInt(s.inTransitCount)}</td>
+            <td class="num" data-label="PO Spend">${fmtMoney(s.totalPurchaseValue)}</td>
+            <td data-label="Risk Band"><span class="badge ${cls}">${esc(s.riskBand)}</span></td>
+          </tr>
+        `;
+      }).join("");
+
+      // FEFO dropdown and matrix
+      const sel = document.getElementById("fefo-sku");
+      if (!sel.options.length) {
+        state.fefoMatrix.forEach(item => {
+          const opt = document.createElement("option");
+          opt.value = item.productId;
+          opt.textContent = `${item.productId} - ${item.productName}`;
+          if (item.productId === "PART002") opt.selected = true;
+          sel.appendChild(opt);
+        });
+      }
+
+      document.getElementById("fefo-matrix-body").innerHTML = state.fefoMatrix.map(item => {
+        const lot = item.nextExpiringShippableLot;
+        const ok = Boolean(lot);
+        return `
+          <tr>
+            <th>${esc(item.productName)} <span style="color:var(--muted);font-weight:400;">(${esc(item.productId)})</span></th>
+            <td data-label="Next Shippable Lot" style="font-family:var(--mono);font-size:12px;">${ok ? esc(lot.lotId.slice(0, 10)) : "NONE"}</td>
+            <td class="num" data-label="Expires">${ok ? esc(lot.expirationDate) : "--"}</td>
+            <td class="num" data-label="Shippable Qty">${fmtInt(item.summary.shippableQuantity)}</td>
+            <td class="num" data-label="Too Soon (<21d)">${fmtInt(item.summary.tooSoonQuantity)}</td>
+            <td class="num" data-label="Expired Qty">${fmtInt(item.summary.expiredQuantity)}</td>
+            <td data-label="Status"><span class="badge ${ok ? "ok" : "crit"}">${ok ? "Shippable" : "Blocked"}</span></td>
+          </tr>
+        `;
+      }).join("");
+
+      // Humidity chart and recent rows
+      renderHumidityChart(state.humidityStormSeries);
+      const combined = [...(state.humidityLiveSeries || []).slice(0, 10), ...(state.humidityStormSeries || []).slice(24, 46)];
+      document.getElementById("humidity-body").innerHTML = combined.map(r => {
+        const cls = r.riskStatus === "Critical" ? "crit" : (r.riskStatus === "Elevated" ? "warn" : "ok");
+        return `
+          <tr>
+            <th>${esc(r.observedAt)}</th>
+            <td class="num" data-label="Relative Humidity"><strong>${r.relativeHumidityPct}%</strong></td>
+            <td class="num" data-label="Temp (C)">${r.temperatureC}</td>
+            <td class="num" data-label="Dew Point (C)">${r.dewPointC}</td>
+            <td data-label="Risk"><span class="badge ${cls}">${esc(r.riskStatus)}</span></td>
+            <td data-label="Source">${esc(r.source)}</td>
+          </tr>
+        `;
+      }).join("");
+
+      await queryFefo();
+    }
+
+    document.getElementById("fefo-query-btn").addEventListener("click", queryFefo);
+    document.getElementById("fefo-sku").addEventListener("change", queryFefo);
+
+    document.getElementById("sync-weather-btn").addEventListener("click", async () => {
+      const btn = document.getElementById("sync-weather-btn");
+      btn.disabled = true;
+      btn.textContent = "Syncing Open-Meteo...";
+      try {
+        const r = await fetch("/api/humidity/sync-live", { method: "POST" });
+        const d = await r.json();
+        const toast = document.getElementById("weather-toast");
+        if (d.ok) {
+          toast.textContent = `Synced Harrisburg PA: ${d.reading.relativeHumidityPct}% RH (${d.reading.riskStatus})${d.issueCreated ? " - SCO Issue raised" : ""}`;
+          await loadDashboard();
+        } else {
+          toast.textContent = `Weather sync error: ${d.error}`;
+        }
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Pull Live Harrisburg Weather";
+      }
+    });
+
+    loadDashboard();
+  </script>
+</body>
+</html>

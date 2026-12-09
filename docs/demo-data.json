@@ -1,0 +1,3598 @@
+{
+  "summary": {
+    "asOfDate": "2026-12-11",
+    "minShelfDays": 21,
+    "warehouse": {
+      "ID": "LOC-WARE-001",
+      "Name": "CrunchCo Distribution Center",
+      "Type": "Warehouse",
+      "Status": "Active",
+      "Street": "1500 Sweetwater Rd",
+      "City": "Harrisburg",
+      "State": "PA",
+      "Country": "USA",
+      "Zip": "17111",
+      "Coordinates": "40.264070, -76.795410"
+    },
+    "kpis": {
+      "expiringOrExpiredInventoryPct": 56.7,
+      "expiredOnlyUnits": 5091,
+      "atRiskUnits": 69660,
+      "totalUnits": 122783,
+      "atRiskLots": 62,
+      "totalLots": 119,
+      "lateSalesOrders": 2665,
+      "openSalesOrders": 400,
+      "totalSalesOrders": 3620,
+      "totalSalesRevenue": 361968.39,
+      "overallSupplierOtdPct": 59.6,
+      "totalLateSupplyShipments": 673,
+      "peakStormHumidityPct": 84.0,
+      "peakStormTime": "2026-12-12 20:00:00",
+      "liveHarrisburgHumidityPct": 51.0,
+      "liveHarrisburgTempC": 4.0,
+      "openIssuesCount": 5
+    },
+    "suppliers": [
+      {
+        "supplierId": "SUP-0001",
+        "supplierName": "North Pole Confections",
+        "totalShipments": 317,
+        "deliveredCount": 304,
+        "onTimeCount": 169,
+        "lateCount": 135,
+        "inTransitCount": 13,
+        "onTimeDeliveryPct": 55.6,
+        "avgHoursLate": 59.2,
+        "purchaseOrderCount": 271,
+        "totalPurchaseValue": 803417.5,
+        "riskBand": "Critical"
+      },
+      {
+        "supplierId": "SUP-0002",
+        "supplierName": "Golden Oven Bakery",
+        "totalShipments": 313,
+        "deliveredCount": 292,
+        "onTimeCount": 165,
+        "lateCount": 127,
+        "inTransitCount": 21,
+        "onTimeDeliveryPct": 56.5,
+        "avgHoursLate": 57.6,
+        "purchaseOrderCount": 259,
+        "totalPurchaseValue": 844320.0,
+        "riskBand": "Critical"
+      },
+      {
+        "supplierId": "SUP-0005",
+        "supplierName": "Prairie Crunch Snacks",
+        "totalShipments": 285,
+        "deliveredCount": 267,
+        "onTimeCount": 153,
+        "lateCount": 114,
+        "inTransitCount": 18,
+        "onTimeDeliveryPct": 57.3,
+        "avgHoursLate": 57.7,
+        "purchaseOrderCount": 229,
+        "totalPurchaseValue": 697105.0,
+        "riskBand": "Critical"
+      },
+      {
+        "supplierId": "SUP-0006",
+        "supplierName": "Ribbon & Box Packaging",
+        "totalShipments": 284,
+        "deliveredCount": 269,
+        "onTimeCount": 162,
+        "lateCount": 107,
+        "inTransitCount": 15,
+        "onTimeDeliveryPct": 60.2,
+        "avgHoursLate": 57.0,
+        "purchaseOrderCount": 246,
+        "totalPurchaseValue": 749035.0,
+        "riskBand": "Watch"
+      },
+      {
+        "supplierId": "SUP-0004",
+        "supplierName": "Harvest Hollow Nut Co.",
+        "totalShipments": 282,
+        "deliveredCount": 259,
+        "onTimeCount": 160,
+        "lateCount": 99,
+        "inTransitCount": 23,
+        "onTimeDeliveryPct": 61.8,
+        "avgHoursLate": 62.8,
+        "purchaseOrderCount": 245,
+        "totalPurchaseValue": 776665.0,
+        "riskBand": "Watch"
+      },
+      {
+        "supplierId": "SUP-0003",
+        "supplierName": "Cocoa Ridge Chocolatiers",
+        "totalShipments": 296,
+        "deliveredCount": 276,
+        "onTimeCount": 185,
+        "lateCount": 91,
+        "inTransitCount": 20,
+        "onTimeDeliveryPct": 67.0,
+        "avgHoursLate": 51.2,
+        "purchaseOrderCount": 260,
+        "totalPurchaseValue": 762437.5,
+        "riskBand": "Healthy"
+      }
+    ],
+    "revenueByProduct": [
+      {
+        "productId": "PROD007",
+        "productName": "Winter Wonderland Grand Basket",
+        "family": "Mixed",
+        "revenue": 79641.15,
+        "units": 885
+      },
+      {
+        "productId": "PROD003",
+        "productName": "Chocolate Deluxe Basket",
+        "family": "Chocolate",
+        "revenue": 53091.15,
+        "units": 885
+      },
+      {
+        "productId": "PROD008",
+        "productName": "Office Party Sharing Tray",
+        "family": "Mixed",
+        "revenue": 50370.84,
+        "units": 916
+      },
+      {
+        "productId": "PROD005",
+        "productName": "Nutcracker Nut Sampler",
+        "family": "Nuts",
+        "revenue": 43991.2,
+        "units": 880
+      },
+      {
+        "productId": "PROD004",
+        "productName": "Gingerbread House Kit Basket",
+        "family": "Cookies",
+        "revenue": 38781.38,
+        "units": 862
+      },
+      {
+        "productId": "PROD001",
+        "productName": "Classic Holiday Cookie Basket",
+        "family": "Cookies",
+        "revenue": 38510.37,
+        "units": 963
+      },
+      {
+        "productId": "PROD002",
+        "productName": "Peppermint Lovers Basket",
+        "family": "Candy",
+        "revenue": 31491.0,
+        "units": 900
+      },
+      {
+        "productId": "PROD006",
+        "productName": "Fireside Snack Box",
+        "family": "Mixed",
+        "revenue": 26091.3,
+        "units": 870
+      }
+    ],
+    "fefoMatrix": [
+      {
+        "productId": "PART001",
+        "productName": "Candy Canes (12 ct)",
+        "productType": "Part",
+        "category": "Candy",
+        "asOfDate": "2026-12-11",
+        "minShelfDays": 21,
+        "minShippableExpirationDate": "2027-01-01",
+        "status": "OK",
+        "nextExpiringShippableLot": {
+          "lotId": "179458b8-4e8d-4c9a-9d5d-e45fe68c8012",
+          "locationId": "LOC-WARE-001",
+          "quantity": 10.0,
+          "uom": "Each",
+          "expirationDate": "2028-01-14",
+          "daysRemaining": 399
+        },
+        "lowerThreshold": 700.0,
+        "upperThreshold": 2430.0,
+        "usedInBaskets": [
+          {
+            "basketId": "PROD002",
+            "basketName": "Peppermint Lovers Basket",
+            "qtyPerBasket": 2.0
+          },
+          {
+            "basketId": "PROD004",
+            "basketName": "Gingerbread House Kit Basket",
+            "qtyPerBasket": 1.0
+          },
+          {
+            "basketId": "PROD007",
+            "basketName": "Winter Wonderland Grand Basket",
+            "qtyPerBasket": 2.0
+          }
+        ],
+        "summary": {
+          "shippableLots": 7,
+          "shippableQuantity": 70.0,
+          "tooSoonLots": 0,
+          "tooSoonQuantity": 0.0,
+          "expiredLots": 0,
+          "expiredQuantity": 0.0
+        },
+        "skippedLots": []
+      },
+      {
+        "productId": "PART002",
+        "productName": "Peppermint Bark (8 oz)",
+        "productType": "Part",
+        "category": "Candy",
+        "asOfDate": "2026-12-11",
+        "minShelfDays": 21,
+        "minShippableExpirationDate": "2027-01-01",
+        "status": "OK",
+        "nextExpiringShippableLot": {
+          "lotId": "1c9129bd-4003-4e36-a232-46e49e7400e1",
+          "locationId": "LOC-WARE-001",
+          "quantity": 1560.0,
+          "uom": "Each",
+          "expirationDate": "2027-01-02",
+          "daysRemaining": 22
+        },
+        "lowerThreshold": 900.0,
+        "upperThreshold": 2050.0,
+        "usedInBaskets": [
+          {
+            "basketId": "PROD002",
+            "basketName": "Peppermint Lovers Basket",
+            "qtyPerBasket": 1.0
+          },
+          {
+            "basketId": "PROD003",
+            "basketName": "Chocolate Deluxe Basket",
+            "qtyPerBasket": 1.0
+          }
+        ],
+        "summary": {
+          "shippableLots": 3,
+          "shippableQuantity": 3970.0,
+          "tooSoonLots": 3,
+          "tooSoonQuantity": 3889.0,
+          "expiredLots": 0,
+          "expiredQuantity": 0.0
+        },
+        "skippedLots": [
+          {
+            "lotId": "b271d9a8-01cf-4d66-9bd3-0adbbcc15ae0",
+            "locationId": "LOC-WARE-001",
+            "quantity": 2239.0,
+            "expirationDate": "2026-12-15",
+            "daysRemaining": 4,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "aa0ef143-55cf-4cc0-9ff9-34636c87420a",
+            "locationId": "LOC-WARE-001",
+            "quantity": 480.0,
+            "expirationDate": "2026-12-17",
+            "daysRemaining": 6,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "6af9dd79-b896-4e12-8301-c935b6b131c2",
+            "locationId": "LOC-WARE-001",
+            "quantity": 1170.0,
+            "expirationDate": "2026-12-30",
+            "daysRemaining": 19,
+            "reason": "expiring_within_min_shelf_window"
+          }
+        ]
+      },
+      {
+        "productId": "PART003",
+        "productName": "Butter Sugar Cookies (12 ct)",
+        "productType": "Part",
+        "category": "Cookies",
+        "asOfDate": "2026-12-11",
+        "minShelfDays": 21,
+        "minShippableExpirationDate": "2027-01-01",
+        "status": "OK",
+        "nextExpiringShippableLot": {
+          "lotId": "111f92ef-a269-4ef6-8e60-475015b0d418",
+          "locationId": "LOC-WARE-001",
+          "quantity": 2960.0,
+          "uom": "Each",
+          "expirationDate": "2027-01-11",
+          "daysRemaining": 31
+        },
+        "lowerThreshold": 600.0,
+        "upperThreshold": 9290.0,
+        "usedInBaskets": [
+          {
+            "basketId": "PROD001",
+            "basketName": "Classic Holiday Cookie Basket",
+            "qtyPerBasket": 2.0
+          },
+          {
+            "basketId": "PROD007",
+            "basketName": "Winter Wonderland Grand Basket",
+            "qtyPerBasket": 1.0
+          },
+          {
+            "basketId": "PROD008",
+            "basketName": "Office Party Sharing Tray",
+            "qtyPerBasket": 3.0
+          }
+        ],
+        "summary": {
+          "shippableLots": 3,
+          "shippableQuantity": 9400.0,
+          "tooSoonLots": 5,
+          "tooSoonQuantity": 18894.0,
+          "expiredLots": 0,
+          "expiredQuantity": 0.0
+        },
+        "skippedLots": [
+          {
+            "lotId": "d9abe5f0-6cc5-4c2d-afac-3991f6893ea7",
+            "locationId": "LOC-WARE-001",
+            "quantity": 1690.0,
+            "expirationDate": "2026-12-14",
+            "daysRemaining": 3,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "b4c03ccd-0a2f-438b-a705-6af6affe96d9",
+            "locationId": "LOC-WARE-001",
+            "quantity": 3570.0,
+            "expirationDate": "2026-12-16",
+            "daysRemaining": 5,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "6e74476b-571d-4c1e-80ab-bf16ab94242b",
+            "locationId": "LOC-WARE-001",
+            "quantity": 3910.0,
+            "expirationDate": "2026-12-19",
+            "daysRemaining": 8,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "617fcb27-461d-4501-8e32-82b72ba26f21",
+            "locationId": "LOC-WARE-001",
+            "quantity": 6164.0,
+            "expirationDate": "2026-12-24",
+            "daysRemaining": 13,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "d61bd1d9-3f64-48e8-8843-749a94ad4cf9",
+            "locationId": "LOC-WARE-001",
+            "quantity": 3560.0,
+            "expirationDate": "2026-12-27",
+            "daysRemaining": 16,
+            "reason": "expiring_within_min_shelf_window"
+          }
+        ]
+      },
+      {
+        "productId": "PART004",
+        "productName": "Gingerbread Cookies (10 ct)",
+        "productType": "Part",
+        "category": "Cookies",
+        "asOfDate": "2026-12-11",
+        "minShelfDays": 21,
+        "minShippableExpirationDate": "2027-01-01",
+        "status": "OK",
+        "nextExpiringShippableLot": {
+          "lotId": "7c6c1fec-05e8-4c04-864c-c1be8d6d942e",
+          "locationId": "LOC-WARE-001",
+          "quantity": 93.0,
+          "uom": "Each",
+          "expirationDate": "2027-01-04",
+          "daysRemaining": 24
+        },
+        "lowerThreshold": 580.0,
+        "upperThreshold": 3430.0,
+        "usedInBaskets": [
+          {
+            "basketId": "PROD001",
+            "basketName": "Classic Holiday Cookie Basket",
+            "qtyPerBasket": 1.0
+          },
+          {
+            "basketId": "PROD004",
+            "basketName": "Gingerbread House Kit Basket",
+            "qtyPerBasket": 1.0
+          },
+          {
+            "basketId": "PROD008",
+            "basketName": "Office Party Sharing Tray",
+            "qtyPerBasket": 3.0
+          }
+        ],
+        "summary": {
+          "shippableLots": 4,
+          "shippableQuantity": 233.0,
+          "tooSoonLots": 4,
+          "tooSoonQuantity": 160.0,
+          "expiredLots": 1,
+          "expiredQuantity": 320.0
+        },
+        "skippedLots": [
+          {
+            "lotId": "dfed08d5-0030-47df-8786-98d6baad9e6b",
+            "locationId": "LOC-WARE-001",
+            "quantity": 320.0,
+            "expirationDate": "2026-11-30",
+            "daysRemaining": -11,
+            "reason": "expired"
+          },
+          {
+            "lotId": "79a7fc07-8c2b-4077-966e-62aa595adb0b",
+            "locationId": "LOC-WARE-001",
+            "quantity": 30.0,
+            "expirationDate": "2026-12-15",
+            "daysRemaining": 4,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "aaa39af4-e716-4e5a-a25f-afe48f412ea7",
+            "locationId": "LOC-WARE-001",
+            "quantity": 30.0,
+            "expirationDate": "2026-12-20",
+            "daysRemaining": 9,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "efcbef4a-6fc6-46fc-babc-2ad17dda4c44",
+            "locationId": "LOC-WARE-001",
+            "quantity": 30.0,
+            "expirationDate": "2026-12-24",
+            "daysRemaining": 13,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "d205327a-20e4-4eb7-a7a7-1fb601614e7a",
+            "locationId": "LOC-WARE-001",
+            "quantity": 70.0,
+            "expirationDate": "2027-01-01",
+            "daysRemaining": 21,
+            "reason": "expiring_within_min_shelf_window"
+          }
+        ]
+      },
+      {
+        "productId": "PART005",
+        "productName": "Gingerbread House Kit",
+        "productType": "Part",
+        "category": "Cookies",
+        "asOfDate": "2026-12-11",
+        "minShelfDays": 21,
+        "minShippableExpirationDate": "2027-01-01",
+        "status": "OK",
+        "nextExpiringShippableLot": {
+          "lotId": "efc9a110-86dc-4a39-a477-10e2a92ae18d",
+          "locationId": "LOC-WARE-001",
+          "quantity": 210.0,
+          "uom": "Each",
+          "expirationDate": "2027-01-09",
+          "daysRemaining": 29
+        },
+        "lowerThreshold": 950.0,
+        "upperThreshold": 4010.0,
+        "usedInBaskets": [
+          {
+            "basketId": "PROD004",
+            "basketName": "Gingerbread House Kit Basket",
+            "qtyPerBasket": 1.0
+          },
+          {
+            "basketId": "PROD007",
+            "basketName": "Winter Wonderland Grand Basket",
+            "qtyPerBasket": 1.0
+          }
+        ],
+        "summary": {
+          "shippableLots": 3,
+          "shippableQuantity": 480.0,
+          "tooSoonLots": 4,
+          "tooSoonQuantity": 1116.0,
+          "expiredLots": 0,
+          "expiredQuantity": 0.0
+        },
+        "skippedLots": [
+          {
+            "lotId": "12f442c5-fa84-4a33-afa6-1f2d7e4aca76",
+            "locationId": "LOC-WARE-001",
+            "quantity": 170.0,
+            "expirationDate": "2026-12-20",
+            "daysRemaining": 9,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "ac487060-81b5-4e2c-813f-4ff3fc3dac7c",
+            "locationId": "LOC-WARE-001",
+            "quantity": 110.0,
+            "expirationDate": "2026-12-24",
+            "daysRemaining": 13,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "e69bcf01-c321-4b5d-89d9-87aad3b5dbab",
+            "locationId": "LOC-WARE-001",
+            "quantity": 300.0,
+            "expirationDate": "2026-12-25",
+            "daysRemaining": 14,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "219f15f8-b9b4-454e-a415-a8ce41812326",
+            "locationId": "LOC-WARE-001",
+            "quantity": 536.0,
+            "expirationDate": "2026-12-30",
+            "daysRemaining": 19,
+            "reason": "expiring_within_min_shelf_window"
+          }
+        ]
+      },
+      {
+        "productId": "PART006",
+        "productName": "Shortbread Tin",
+        "productType": "Part",
+        "category": "Cookies",
+        "asOfDate": "2026-12-11",
+        "minShelfDays": 21,
+        "minShippableExpirationDate": "2027-01-01",
+        "status": "OK",
+        "nextExpiringShippableLot": {
+          "lotId": "ff7cdb7c-2da2-42eb-978b-c5a4f0ccee74",
+          "locationId": "LOC-WARE-001",
+          "quantity": 250.0,
+          "uom": "Each",
+          "expirationDate": "2027-01-10",
+          "daysRemaining": 30
+        },
+        "lowerThreshold": 850.0,
+        "upperThreshold": 2480.0,
+        "usedInBaskets": [
+          {
+            "basketId": "PROD001",
+            "basketName": "Classic Holiday Cookie Basket",
+            "qtyPerBasket": 1.0
+          }
+        ],
+        "summary": {
+          "shippableLots": 5,
+          "shippableQuantity": 2670.0,
+          "tooSoonLots": 3,
+          "tooSoonQuantity": 2849.0,
+          "expiredLots": 0,
+          "expiredQuantity": 0.0
+        },
+        "skippedLots": [
+          {
+            "lotId": "372c1c4a-8e8c-4073-8847-c591e4355023",
+            "locationId": "LOC-WARE-001",
+            "quantity": 780.0,
+            "expirationDate": "2026-12-19",
+            "daysRemaining": 8,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "91befc82-0db9-4f84-9598-06d004377434",
+            "locationId": "LOC-WARE-001",
+            "quantity": 920.0,
+            "expirationDate": "2026-12-24",
+            "daysRemaining": 13,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "6f26d1d3-4d7d-4430-ba80-458ca83ffc97",
+            "locationId": "LOC-WARE-001",
+            "quantity": 1149.0,
+            "expirationDate": "2026-12-30",
+            "daysRemaining": 19,
+            "reason": "expiring_within_min_shelf_window"
+          }
+        ]
+      },
+      {
+        "productId": "PART007",
+        "productName": "Milk Chocolate Truffles (12 ct)",
+        "productType": "Part",
+        "category": "Chocolate",
+        "asOfDate": "2026-12-11",
+        "minShelfDays": 21,
+        "minShippableExpirationDate": "2027-01-01",
+        "status": "OK",
+        "nextExpiringShippableLot": {
+          "lotId": "0ffff886-2f11-440c-838c-7936e1f4c0b0",
+          "locationId": "LOC-WARE-001",
+          "quantity": 1880.0,
+          "uom": "Each",
+          "expirationDate": "2027-01-11",
+          "daysRemaining": 31
+        },
+        "lowerThreshold": 620.0,
+        "upperThreshold": 8510.0,
+        "usedInBaskets": [
+          {
+            "basketId": "PROD003",
+            "basketName": "Chocolate Deluxe Basket",
+            "qtyPerBasket": 2.0
+          },
+          {
+            "basketId": "PROD007",
+            "basketName": "Winter Wonderland Grand Basket",
+            "qtyPerBasket": 1.0
+          }
+        ],
+        "summary": {
+          "shippableLots": 4,
+          "shippableQuantity": 11568.0,
+          "tooSoonLots": 3,
+          "tooSoonQuantity": 5780.0,
+          "expiredLots": 1,
+          "expiredQuantity": 340.0
+        },
+        "skippedLots": [
+          {
+            "lotId": "66e22b76-1e59-46c1-be83-8b60328491aa",
+            "locationId": "LOC-WARE-001",
+            "quantity": 340.0,
+            "expirationDate": "2026-11-24",
+            "daysRemaining": -17,
+            "reason": "expired"
+          },
+          {
+            "lotId": "9612fc25-401d-498f-b75f-c62dbed51d5f",
+            "locationId": "LOC-WARE-001",
+            "quantity": 1260.0,
+            "expirationDate": "2026-12-21",
+            "daysRemaining": 10,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "7f939b4c-7e62-456d-ab81-94b1ffde2dbd",
+            "locationId": "LOC-WARE-001",
+            "quantity": 1620.0,
+            "expirationDate": "2026-12-25",
+            "daysRemaining": 14,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "9127f772-062b-4f2c-a565-ae0f5d76edcf",
+            "locationId": "LOC-WARE-001",
+            "quantity": 2900.0,
+            "expirationDate": "2027-01-01",
+            "daysRemaining": 21,
+            "reason": "expiring_within_min_shelf_window"
+          }
+        ]
+      },
+      {
+        "productId": "PART008",
+        "productName": "Dark Chocolate Santas",
+        "productType": "Part",
+        "category": "Chocolate",
+        "asOfDate": "2026-12-11",
+        "minShelfDays": 21,
+        "minShippableExpirationDate": "2027-01-01",
+        "status": "OK",
+        "nextExpiringShippableLot": {
+          "lotId": "992db0b1-e51d-49d3-8538-01541d1e12ad",
+          "locationId": "LOC-WARE-001",
+          "quantity": 60.0,
+          "uom": "Each",
+          "expirationDate": "2027-01-11",
+          "daysRemaining": 31
+        },
+        "lowerThreshold": 620.0,
+        "upperThreshold": 3070.0,
+        "usedInBaskets": [
+          {
+            "basketId": "PROD003",
+            "basketName": "Chocolate Deluxe Basket",
+            "qtyPerBasket": 3.0
+          },
+          {
+            "basketId": "PROD008",
+            "basketName": "Office Party Sharing Tray",
+            "qtyPerBasket": 4.0
+          }
+        ],
+        "summary": {
+          "shippableLots": 5,
+          "shippableQuantity": 380.0,
+          "tooSoonLots": 3,
+          "tooSoonQuantity": 240.0,
+          "expiredLots": 1,
+          "expiredQuantity": 350.0
+        },
+        "skippedLots": [
+          {
+            "lotId": "58cc1392-b482-4d1d-bb7c-0c4394c3bc79",
+            "locationId": "LOC-WARE-001",
+            "quantity": 350.0,
+            "expirationDate": "2026-12-09",
+            "daysRemaining": -2,
+            "reason": "expired"
+          },
+          {
+            "lotId": "9047ff54-6e7c-4f99-be67-ebf81e765573",
+            "locationId": "LOC-WARE-001",
+            "quantity": 40.0,
+            "expirationDate": "2026-12-20",
+            "daysRemaining": 9,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "78539c80-7427-4b78-890f-603a3026f17e",
+            "locationId": "LOC-WARE-001",
+            "quantity": 100.0,
+            "expirationDate": "2026-12-21",
+            "daysRemaining": 10,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "11d03c9b-6b43-4bb8-a9fb-47d44b40880c",
+            "locationId": "LOC-WARE-001",
+            "quantity": 100.0,
+            "expirationDate": "2026-12-24",
+            "daysRemaining": 13,
+            "reason": "expiring_within_min_shelf_window"
+          }
+        ]
+      },
+      {
+        "productId": "PART009",
+        "productName": "Hot Cocoa Mix (6 pk)",
+        "productType": "Part",
+        "category": "Beverage",
+        "asOfDate": "2026-12-11",
+        "minShelfDays": 21,
+        "minShippableExpirationDate": "2027-01-01",
+        "status": "OK",
+        "nextExpiringShippableLot": {
+          "lotId": "51ca52a8-a489-4d56-87fe-01083852c8cb",
+          "locationId": "LOC-WARE-001",
+          "quantity": 300.0,
+          "uom": "Each",
+          "expirationDate": "2027-01-24",
+          "daysRemaining": 44
+        },
+        "lowerThreshold": 810.0,
+        "upperThreshold": 6800.0,
+        "usedInBaskets": [
+          {
+            "basketId": "PROD001",
+            "basketName": "Classic Holiday Cookie Basket",
+            "qtyPerBasket": 1.0
+          },
+          {
+            "basketId": "PROD002",
+            "basketName": "Peppermint Lovers Basket",
+            "qtyPerBasket": 1.0
+          },
+          {
+            "basketId": "PROD006",
+            "basketName": "Fireside Snack Box",
+            "qtyPerBasket": 1.0
+          }
+        ],
+        "summary": {
+          "shippableLots": 2,
+          "shippableQuantity": 1762.0,
+          "tooSoonLots": 5,
+          "tooSoonQuantity": 3760.0,
+          "expiredLots": 0,
+          "expiredQuantity": 0.0
+        },
+        "skippedLots": [
+          {
+            "lotId": "4bea335e-fbc7-4961-906f-ada1b31ca591",
+            "locationId": "LOC-WARE-001",
+            "quantity": 710.0,
+            "expirationDate": "2026-12-14",
+            "daysRemaining": 3,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "5cc8336b-c63e-4ee7-a835-402494662d5b",
+            "locationId": "LOC-WARE-001",
+            "quantity": 730.0,
+            "expirationDate": "2026-12-15",
+            "daysRemaining": 4,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "ac8dd60e-20c5-4f16-ab88-2d065a8e9d97",
+            "locationId": "LOC-WARE-001",
+            "quantity": 1170.0,
+            "expirationDate": "2026-12-23",
+            "daysRemaining": 12,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "c9931443-42d0-4ca0-8f71-3559bae06872",
+            "locationId": "LOC-WARE-001",
+            "quantity": 480.0,
+            "expirationDate": "2026-12-28",
+            "daysRemaining": 17,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "091494d5-886c-4bf4-8871-bca5096200f8",
+            "locationId": "LOC-WARE-001",
+            "quantity": 670.0,
+            "expirationDate": "2026-12-29",
+            "daysRemaining": 18,
+            "reason": "expiring_within_min_shelf_window"
+          }
+        ]
+      },
+      {
+        "productId": "PART010",
+        "productName": "Roasted Cinnamon Almonds (8 oz)",
+        "productType": "Part",
+        "category": "Nuts",
+        "asOfDate": "2026-12-11",
+        "minShelfDays": 21,
+        "minShippableExpirationDate": "2027-01-01",
+        "status": "OK",
+        "nextExpiringShippableLot": {
+          "lotId": "6742eed0-28ce-41d8-9e13-4f691b079fe2",
+          "locationId": "LOC-WARE-001",
+          "quantity": 1804.0,
+          "uom": "Each",
+          "expirationDate": "2027-01-03",
+          "daysRemaining": 23
+        },
+        "lowerThreshold": 760.0,
+        "upperThreshold": 3890.0,
+        "usedInBaskets": [
+          {
+            "basketId": "PROD005",
+            "basketName": "Nutcracker Nut Sampler",
+            "qtyPerBasket": 1.0
+          }
+        ],
+        "summary": {
+          "shippableLots": 3,
+          "shippableQuantity": 2934.0,
+          "tooSoonLots": 3,
+          "tooSoonQuantity": 2700.0,
+          "expiredLots": 0,
+          "expiredQuantity": 0.0
+        },
+        "skippedLots": [
+          {
+            "lotId": "a57fa712-6efe-44ee-8478-ef4e90124053",
+            "locationId": "LOC-WARE-001",
+            "quantity": 410.0,
+            "expirationDate": "2026-12-12",
+            "daysRemaining": 1,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "03e8cb54-41fb-44b2-ab0d-889da81de0ee",
+            "locationId": "LOC-WARE-001",
+            "quantity": 920.0,
+            "expirationDate": "2026-12-20",
+            "daysRemaining": 9,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "798109d2-c945-4a27-8eea-3447bd83a53c",
+            "locationId": "LOC-WARE-001",
+            "quantity": 1370.0,
+            "expirationDate": "2026-12-21",
+            "daysRemaining": 10,
+            "reason": "expiring_within_min_shelf_window"
+          }
+        ]
+      },
+      {
+        "productId": "PART011",
+        "productName": "Honey Roasted Cashews (8 oz)",
+        "productType": "Part",
+        "category": "Nuts",
+        "asOfDate": "2026-12-11",
+        "minShelfDays": 21,
+        "minShippableExpirationDate": "2027-01-01",
+        "status": "OK",
+        "nextExpiringShippableLot": {
+          "lotId": "d7fe2bac-d18e-4feb-a9cf-f26c2849e6ab",
+          "locationId": "LOC-WARE-001",
+          "quantity": 190.0,
+          "uom": "Each",
+          "expirationDate": "2027-01-06",
+          "daysRemaining": 26
+        },
+        "lowerThreshold": 780.0,
+        "upperThreshold": 2670.0,
+        "usedInBaskets": [
+          {
+            "basketId": "PROD005",
+            "basketName": "Nutcracker Nut Sampler",
+            "qtyPerBasket": 1.0
+          }
+        ],
+        "summary": {
+          "shippableLots": 3,
+          "shippableQuantity": 860.0,
+          "tooSoonLots": 5,
+          "tooSoonQuantity": 2069.0,
+          "expiredLots": 0,
+          "expiredQuantity": 0.0
+        },
+        "skippedLots": [
+          {
+            "lotId": "04eed56e-0e33-4aa9-bd47-4cc52f112c60",
+            "locationId": "LOC-WARE-001",
+            "quantity": 240.0,
+            "expirationDate": "2026-12-14",
+            "daysRemaining": 3,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "f513cf3c-7caf-49ca-8d4e-e3014ebcacee",
+            "locationId": "LOC-WARE-001",
+            "quantity": 500.0,
+            "expirationDate": "2026-12-18",
+            "daysRemaining": 7,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "9a647667-7e04-4418-9eb0-6eacf0be926c",
+            "locationId": "LOC-WARE-001",
+            "quantity": 250.0,
+            "expirationDate": "2026-12-19",
+            "daysRemaining": 8,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "ac782548-74a1-4cab-b3b1-65c394432361",
+            "locationId": "LOC-WARE-001",
+            "quantity": 669.0,
+            "expirationDate": "2026-12-20",
+            "daysRemaining": 9,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "d087019c-c6c4-44d6-816a-ec3ab223000a",
+            "locationId": "LOC-WARE-001",
+            "quantity": 410.0,
+            "expirationDate": "2027-01-01",
+            "daysRemaining": 21,
+            "reason": "expiring_within_min_shelf_window"
+          }
+        ]
+      },
+      {
+        "productId": "PART012",
+        "productName": "Mixed Holiday Nuts (16 oz)",
+        "productType": "Part",
+        "category": "Nuts",
+        "asOfDate": "2026-12-11",
+        "minShelfDays": 21,
+        "minShippableExpirationDate": "2027-01-01",
+        "status": "OK",
+        "nextExpiringShippableLot": {
+          "lotId": "8cd72e81-7c4b-453c-bb15-e2a4f21740c0",
+          "locationId": "LOC-WARE-001",
+          "quantity": 810.0,
+          "uom": "Each",
+          "expirationDate": "2027-01-05",
+          "daysRemaining": 25
+        },
+        "lowerThreshold": 710.0,
+        "upperThreshold": 1650.0,
+        "usedInBaskets": [
+          {
+            "basketId": "PROD005",
+            "basketName": "Nutcracker Nut Sampler",
+            "qtyPerBasket": 1.0
+          },
+          {
+            "basketId": "PROD007",
+            "basketName": "Winter Wonderland Grand Basket",
+            "qtyPerBasket": 1.0
+          }
+        ],
+        "summary": {
+          "shippableLots": 4,
+          "shippableQuantity": 3947.0,
+          "tooSoonLots": 4,
+          "tooSoonQuantity": 3850.0,
+          "expiredLots": 0,
+          "expiredQuantity": 0.0
+        },
+        "skippedLots": [
+          {
+            "lotId": "5f3a8f3d-4b61-4061-89aa-14f6debeba6b",
+            "locationId": "LOC-WARE-001",
+            "quantity": 1080.0,
+            "expirationDate": "2026-12-17",
+            "daysRemaining": 6,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "071a5339-acf0-4a8d-a46a-041678684f96",
+            "locationId": "LOC-WARE-001",
+            "quantity": 690.0,
+            "expirationDate": "2026-12-18",
+            "daysRemaining": 7,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "9f11feae-5fa5-4333-9b6c-d062d507f7c7",
+            "locationId": "LOC-WARE-001",
+            "quantity": 1060.0,
+            "expirationDate": "2026-12-19",
+            "daysRemaining": 8,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "cd93a7ec-1e7f-43c8-846a-72e93c37582c",
+            "locationId": "LOC-WARE-001",
+            "quantity": 1020.0,
+            "expirationDate": "2026-12-23",
+            "daysRemaining": 12,
+            "reason": "expiring_within_min_shelf_window"
+          }
+        ]
+      },
+      {
+        "productId": "PART013",
+        "productName": "Caramel Popcorn Tin",
+        "productType": "Part",
+        "category": "Snacks",
+        "asOfDate": "2026-12-11",
+        "minShelfDays": 21,
+        "minShippableExpirationDate": "2027-01-01",
+        "status": "OK",
+        "nextExpiringShippableLot": {
+          "lotId": "6d9a80a5-f2c8-484d-b9bd-c040b7e480ee",
+          "locationId": "LOC-WARE-001",
+          "quantity": 360.0,
+          "uom": "Each",
+          "expirationDate": "2027-01-11",
+          "daysRemaining": 31
+        },
+        "lowerThreshold": 830.0,
+        "upperThreshold": 3020.0,
+        "usedInBaskets": [
+          {
+            "basketId": "PROD006",
+            "basketName": "Fireside Snack Box",
+            "qtyPerBasket": 1.0
+          },
+          {
+            "basketId": "PROD007",
+            "basketName": "Winter Wonderland Grand Basket",
+            "qtyPerBasket": 1.0
+          }
+        ],
+        "summary": {
+          "shippableLots": 3,
+          "shippableQuantity": 2040.0,
+          "tooSoonLots": 3,
+          "tooSoonQuantity": 2420.0,
+          "expiredLots": 2,
+          "expiredQuantity": 1815.0
+        },
+        "skippedLots": [
+          {
+            "lotId": "43f3edb1-4122-441e-9223-88f96cc8233c",
+            "locationId": "LOC-WARE-001",
+            "quantity": 1725.0,
+            "expirationDate": "2026-12-02",
+            "daysRemaining": -9,
+            "reason": "expired"
+          },
+          {
+            "lotId": "e4194691-d29f-4462-af47-aee8c0bc1c63",
+            "locationId": "LOC-WARE-001",
+            "quantity": 90.0,
+            "expirationDate": "2026-12-02",
+            "daysRemaining": -9,
+            "reason": "expired"
+          },
+          {
+            "lotId": "0f9327e6-0253-4692-9dc5-ce1d6618a2ff",
+            "locationId": "LOC-WARE-001",
+            "quantity": 610.0,
+            "expirationDate": "2026-12-15",
+            "daysRemaining": 4,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "e5846d51-0537-4111-a501-0ff8ccb43a35",
+            "locationId": "LOC-WARE-001",
+            "quantity": 1110.0,
+            "expirationDate": "2026-12-20",
+            "daysRemaining": 9,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "aacda98c-5e01-4441-8ce5-82e35a56b328",
+            "locationId": "LOC-WARE-001",
+            "quantity": 700.0,
+            "expirationDate": "2026-12-20",
+            "daysRemaining": 9,
+            "reason": "expiring_within_min_shelf_window"
+          }
+        ]
+      },
+      {
+        "productId": "PART014",
+        "productName": "Cranberry Granola Bars (6 ct)",
+        "productType": "Part",
+        "category": "Snacks",
+        "asOfDate": "2026-12-11",
+        "minShelfDays": 21,
+        "minShippableExpirationDate": "2027-01-01",
+        "status": "OK",
+        "nextExpiringShippableLot": {
+          "lotId": "05889868-3f55-44bb-983c-ad194380f269",
+          "locationId": "LOC-WARE-001",
+          "quantity": 950.0,
+          "uom": "Each",
+          "expirationDate": "2027-01-27",
+          "daysRemaining": 47
+        },
+        "lowerThreshold": 850.0,
+        "upperThreshold": 6580.0,
+        "usedInBaskets": [
+          {
+            "basketId": "PROD006",
+            "basketName": "Fireside Snack Box",
+            "qtyPerBasket": 2.0
+          }
+        ],
+        "summary": {
+          "shippableLots": 2,
+          "shippableQuantity": 1960.0,
+          "tooSoonLots": 5,
+          "tooSoonQuantity": 10742.0,
+          "expiredLots": 1,
+          "expiredQuantity": 270.0
+        },
+        "skippedLots": [
+          {
+            "lotId": "eddf1318-de95-4631-a79d-f3bf867212cc",
+            "locationId": "LOC-WARE-001",
+            "quantity": 270.0,
+            "expirationDate": "2026-12-09",
+            "daysRemaining": -2,
+            "reason": "expired"
+          },
+          {
+            "lotId": "553bfb64-4eef-457f-b389-9452a6f42a8e",
+            "locationId": "LOC-WARE-001",
+            "quantity": 2190.0,
+            "expirationDate": "2026-12-12",
+            "daysRemaining": 1,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "e551ded5-971f-4a5c-be07-88eefe988740",
+            "locationId": "LOC-WARE-001",
+            "quantity": 3152.0,
+            "expirationDate": "2026-12-14",
+            "daysRemaining": 3,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "f62c16b1-19c7-4881-965f-720a1879c41f",
+            "locationId": "LOC-WARE-001",
+            "quantity": 2210.0,
+            "expirationDate": "2026-12-17",
+            "daysRemaining": 6,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "799afb0e-c7aa-4a9a-bf02-7dbfe43f7bca",
+            "locationId": "LOC-WARE-001",
+            "quantity": 1920.0,
+            "expirationDate": "2026-12-19",
+            "daysRemaining": 8,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "a5103ad1-ee43-4e7b-91d6-f58a949624ac",
+            "locationId": "LOC-WARE-001",
+            "quantity": 1270.0,
+            "expirationDate": "2026-12-29",
+            "daysRemaining": 18,
+            "reason": "expiring_within_min_shelf_window"
+          }
+        ]
+      },
+      {
+        "productId": "PART015",
+        "productName": "Chocolate Covered Pretzels (8 oz)",
+        "productType": "Part",
+        "category": "Snacks",
+        "asOfDate": "2026-12-11",
+        "minShelfDays": 21,
+        "minShippableExpirationDate": "2027-01-01",
+        "status": "OK",
+        "nextExpiringShippableLot": {
+          "lotId": "263260df-84be-437a-b740-1f8270d31c72",
+          "locationId": "LOC-WARE-001",
+          "quantity": 1650.0,
+          "uom": "Each",
+          "expirationDate": "2027-01-11",
+          "daysRemaining": 31
+        },
+        "lowerThreshold": 860.0,
+        "upperThreshold": 4690.0,
+        "usedInBaskets": [
+          {
+            "basketId": "PROD003",
+            "basketName": "Chocolate Deluxe Basket",
+            "qtyPerBasket": 1.0
+          },
+          {
+            "basketId": "PROD006",
+            "basketName": "Fireside Snack Box",
+            "qtyPerBasket": 1.0
+          },
+          {
+            "basketId": "PROD008",
+            "basketName": "Office Party Sharing Tray",
+            "qtyPerBasket": 2.0
+          }
+        ],
+        "summary": {
+          "shippableLots": 4,
+          "shippableQuantity": 8559.0,
+          "tooSoonLots": 2,
+          "tooSoonQuantity": 3810.0,
+          "expiredLots": 1,
+          "expiredQuantity": 230.0
+        },
+        "skippedLots": [
+          {
+            "lotId": "364c0237-587f-47e1-821e-b92595de7cc7",
+            "locationId": "LOC-WARE-001",
+            "quantity": 230.0,
+            "expirationDate": "2026-11-21",
+            "daysRemaining": -20,
+            "reason": "expired"
+          },
+          {
+            "lotId": "c66f134e-588d-4544-a63b-4d639076d743",
+            "locationId": "LOC-WARE-001",
+            "quantity": 1100.0,
+            "expirationDate": "2026-12-27",
+            "daysRemaining": 16,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "bf3594bd-e82b-4551-8ff8-2c4f4d874f87",
+            "locationId": "LOC-WARE-001",
+            "quantity": 2710.0,
+            "expirationDate": "2026-12-28",
+            "daysRemaining": 17,
+            "reason": "expiring_within_min_shelf_window"
+          }
+        ]
+      },
+      {
+        "productId": "PART016",
+        "productName": "Gift Basket & Wrap Set",
+        "productType": "Part",
+        "category": "Packaging",
+        "asOfDate": "2026-12-11",
+        "minShelfDays": 21,
+        "minShippableExpirationDate": "2027-01-01",
+        "status": "OK",
+        "nextExpiringShippableLot": {
+          "lotId": "19c886cf-d4f4-49d1-9bdd-8bd3ce62d085",
+          "locationId": "LOC-WARE-001",
+          "quantity": 1280.0,
+          "uom": "Each",
+          "expirationDate": "2027-01-25",
+          "daysRemaining": 45
+        },
+        "lowerThreshold": 910.0,
+        "upperThreshold": 6790.0,
+        "usedInBaskets": [
+          {
+            "basketId": "PROD001",
+            "basketName": "Classic Holiday Cookie Basket",
+            "qtyPerBasket": 1.0
+          },
+          {
+            "basketId": "PROD002",
+            "basketName": "Peppermint Lovers Basket",
+            "qtyPerBasket": 1.0
+          },
+          {
+            "basketId": "PROD003",
+            "basketName": "Chocolate Deluxe Basket",
+            "qtyPerBasket": 1.0
+          },
+          {
+            "basketId": "PROD004",
+            "basketName": "Gingerbread House Kit Basket",
+            "qtyPerBasket": 1.0
+          },
+          {
+            "basketId": "PROD005",
+            "basketName": "Nutcracker Nut Sampler",
+            "qtyPerBasket": 1.0
+          },
+          {
+            "basketId": "PROD006",
+            "basketName": "Fireside Snack Box",
+            "qtyPerBasket": 1.0
+          },
+          {
+            "basketId": "PROD007",
+            "basketName": "Winter Wonderland Grand Basket",
+            "qtyPerBasket": 1.0
+          },
+          {
+            "basketId": "PROD008",
+            "basketName": "Office Party Sharing Tray",
+            "qtyPerBasket": 1.0
+          }
+        ],
+        "summary": {
+          "shippableLots": 2,
+          "shippableQuantity": 2290.0,
+          "tooSoonLots": 2,
+          "tooSoonQuantity": 2290.0,
+          "expiredLots": 1,
+          "expiredQuantity": 1766.0
+        },
+        "skippedLots": [
+          {
+            "lotId": "e8df585d-7a65-4cfa-8c0c-ad79a49d7bdd",
+            "locationId": "LOC-WARE-001",
+            "quantity": 1766.0,
+            "expirationDate": "2026-11-30",
+            "daysRemaining": -11,
+            "reason": "expired"
+          },
+          {
+            "lotId": "0e501ed1-9ac9-4071-8f08-b0a4ff1d3bde",
+            "locationId": "LOC-WARE-001",
+            "quantity": 1190.0,
+            "expirationDate": "2026-12-15",
+            "daysRemaining": 4,
+            "reason": "expiring_within_min_shelf_window"
+          },
+          {
+            "lotId": "6858dddc-0d51-406c-b3a9-358ab92b4e80",
+            "locationId": "LOC-WARE-001",
+            "quantity": 1100.0,
+            "expirationDate": "2026-12-26",
+            "daysRemaining": 15,
+            "reason": "expiring_within_min_shelf_window"
+          }
+        ]
+      }
+    ],
+    "humidityStormSeries": [
+      {
+        "uid": "HUM-PA-2026121106",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-11 06:00:00",
+        "relativeHumidityPct": 47.3,
+        "temperatureC": 0.4,
+        "dewPointC": -9.5,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121107",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-11 07:00:00",
+        "relativeHumidityPct": 47.4,
+        "temperatureC": -0.0,
+        "dewPointC": -9.9,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121108",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-11 08:00:00",
+        "relativeHumidityPct": 47.7,
+        "temperatureC": -0.3,
+        "dewPointC": -10.1,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121109",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-11 09:00:00",
+        "relativeHumidityPct": 48.2,
+        "temperatureC": -0.4,
+        "dewPointC": -10.0,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121110",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-11 10:00:00",
+        "relativeHumidityPct": 48.9,
+        "temperatureC": -0.3,
+        "dewPointC": -9.8,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121111",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-11 11:00:00",
+        "relativeHumidityPct": 49.7,
+        "temperatureC": -0.0,
+        "dewPointC": -9.3,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121112",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-11 12:00:00",
+        "relativeHumidityPct": 50.5,
+        "temperatureC": 0.4,
+        "dewPointC": -8.7,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121113",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-11 13:00:00",
+        "relativeHumidityPct": 51.3,
+        "temperatureC": 1.0,
+        "dewPointC": -7.9,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121114",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-11 14:00:00",
+        "relativeHumidityPct": 52.1,
+        "temperatureC": 1.7,
+        "dewPointC": -7.1,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121115",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-11 15:00:00",
+        "relativeHumidityPct": 52.8,
+        "temperatureC": 2.4,
+        "dewPointC": -6.3,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121116",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-11 16:00:00",
+        "relativeHumidityPct": 53.3,
+        "temperatureC": 3.1,
+        "dewPointC": -5.5,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121117",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-11 17:00:00",
+        "relativeHumidityPct": 53.6,
+        "temperatureC": 3.8,
+        "dewPointC": -4.8,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121118",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-11 18:00:00",
+        "relativeHumidityPct": 53.7,
+        "temperatureC": 4.4,
+        "dewPointC": -4.2,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121119",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-11 19:00:00",
+        "relativeHumidityPct": 53.6,
+        "temperatureC": 4.8,
+        "dewPointC": -3.8,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121120",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-11 20:00:00",
+        "relativeHumidityPct": 53.3,
+        "temperatureC": 5.1,
+        "dewPointC": -3.6,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121121",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-11 21:00:00",
+        "relativeHumidityPct": 52.8,
+        "temperatureC": 5.2,
+        "dewPointC": -3.7,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121122",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-11 22:00:00",
+        "relativeHumidityPct": 52.1,
+        "temperatureC": 5.1,
+        "dewPointC": -3.9,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121123",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-11 23:00:00",
+        "relativeHumidityPct": 51.3,
+        "temperatureC": 4.8,
+        "dewPointC": -4.4,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121200",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-12 00:00:00",
+        "relativeHumidityPct": 52.6,
+        "temperatureC": 4.4,
+        "dewPointC": -4.5,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121201",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-12 01:00:00",
+        "relativeHumidityPct": 52.4,
+        "temperatureC": 3.8,
+        "dewPointC": -5.1,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121202",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-12 02:00:00",
+        "relativeHumidityPct": 52.3,
+        "temperatureC": 3.1,
+        "dewPointC": -5.7,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121203",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-12 03:00:00",
+        "relativeHumidityPct": 52.5,
+        "temperatureC": 2.4,
+        "dewPointC": -6.3,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121204",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-12 04:00:00",
+        "relativeHumidityPct": 52.9,
+        "temperatureC": 1.7,
+        "dewPointC": -6.9,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121205",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-12 05:00:00",
+        "relativeHumidityPct": 53.7,
+        "temperatureC": 1.0,
+        "dewPointC": -7.3,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121206",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-12 06:00:00",
+        "relativeHumidityPct": 54.9,
+        "temperatureC": 0.4,
+        "dewPointC": -7.6,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121207",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-12 07:00:00",
+        "relativeHumidityPct": 56.4,
+        "temperatureC": -0.0,
+        "dewPointC": -7.6,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121208",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-12 08:00:00",
+        "relativeHumidityPct": 58.3,
+        "temperatureC": -0.3,
+        "dewPointC": -7.5,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121209",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-12 09:00:00",
+        "relativeHumidityPct": 60.5,
+        "temperatureC": -0.4,
+        "dewPointC": -7.1,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121210",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-12 10:00:00",
+        "relativeHumidityPct": 63.0,
+        "temperatureC": -2.1,
+        "dewPointC": -8.2,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121211",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-12 11:00:00",
+        "relativeHumidityPct": 65.7,
+        "temperatureC": -1.8,
+        "dewPointC": -7.4,
+        "riskStatus": "Elevated",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121212",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-12 12:00:00",
+        "relativeHumidityPct": 68.5,
+        "temperatureC": -1.4,
+        "dewPointC": -6.4,
+        "riskStatus": "Elevated",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121213",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-12 13:00:00",
+        "relativeHumidityPct": 71.4,
+        "temperatureC": -0.8,
+        "dewPointC": -5.3,
+        "riskStatus": "Elevated",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121214",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-12 14:00:00",
+        "relativeHumidityPct": 74.1,
+        "temperatureC": -0.1,
+        "dewPointC": -4.2,
+        "riskStatus": "Elevated",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121215",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-12 15:00:00",
+        "relativeHumidityPct": 76.7,
+        "temperatureC": 0.6,
+        "dewPointC": -3.0,
+        "riskStatus": "Critical",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121216",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-12 16:00:00",
+        "relativeHumidityPct": 79.0,
+        "temperatureC": 1.3,
+        "dewPointC": -1.9,
+        "riskStatus": "Critical",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121217",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-12 17:00:00",
+        "relativeHumidityPct": 80.9,
+        "temperatureC": 2.0,
+        "dewPointC": -0.9,
+        "riskStatus": "Critical",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121218",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-12 18:00:00",
+        "relativeHumidityPct": 82.4,
+        "temperatureC": 2.6,
+        "dewPointC": -0.1,
+        "riskStatus": "Critical",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121219",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-12 19:00:00",
+        "relativeHumidityPct": 83.5,
+        "temperatureC": 3.0,
+        "dewPointC": 0.5,
+        "riskStatus": "Critical",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121220",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-12 20:00:00",
+        "relativeHumidityPct": 84.0,
+        "temperatureC": 3.3,
+        "dewPointC": 0.9,
+        "riskStatus": "Critical",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121221",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-12 21:00:00",
+        "relativeHumidityPct": 84.0,
+        "temperatureC": 3.4,
+        "dewPointC": 1.0,
+        "riskStatus": "Critical",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121222",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-12 22:00:00",
+        "relativeHumidityPct": 83.5,
+        "temperatureC": 3.3,
+        "dewPointC": 0.8,
+        "riskStatus": "Critical",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121223",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-12 23:00:00",
+        "relativeHumidityPct": 82.6,
+        "temperatureC": 3.0,
+        "dewPointC": 0.3,
+        "riskStatus": "Critical",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121300",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-13 00:00:00",
+        "relativeHumidityPct": 81.2,
+        "temperatureC": 2.6,
+        "dewPointC": -0.3,
+        "riskStatus": "Critical",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121301",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-13 01:00:00",
+        "relativeHumidityPct": 79.5,
+        "temperatureC": 2.0,
+        "dewPointC": -1.2,
+        "riskStatus": "Critical",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121302",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-13 02:00:00",
+        "relativeHumidityPct": 77.6,
+        "temperatureC": 1.3,
+        "dewPointC": -2.2,
+        "riskStatus": "Critical",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121303",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-13 03:00:00",
+        "relativeHumidityPct": 75.6,
+        "temperatureC": 0.6,
+        "dewPointC": -3.2,
+        "riskStatus": "Critical",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121304",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-13 04:00:00",
+        "relativeHumidityPct": 73.5,
+        "temperatureC": -0.1,
+        "dewPointC": -4.3,
+        "riskStatus": "Elevated",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121305",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-13 05:00:00",
+        "relativeHumidityPct": 71.3,
+        "temperatureC": -0.8,
+        "dewPointC": -5.3,
+        "riskStatus": "Elevated",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121306",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-13 06:00:00",
+        "relativeHumidityPct": 69.3,
+        "temperatureC": -1.4,
+        "dewPointC": -6.3,
+        "riskStatus": "Elevated",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121307",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-13 07:00:00",
+        "relativeHumidityPct": 67.5,
+        "temperatureC": -1.8,
+        "dewPointC": -7.0,
+        "riskStatus": "Elevated",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121308",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-13 08:00:00",
+        "relativeHumidityPct": 65.8,
+        "temperatureC": -2.1,
+        "dewPointC": -7.6,
+        "riskStatus": "Elevated",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121309",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-13 09:00:00",
+        "relativeHumidityPct": 64.3,
+        "temperatureC": -2.2,
+        "dewPointC": -8.0,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121310",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-13 10:00:00",
+        "relativeHumidityPct": 63.0,
+        "temperatureC": -2.1,
+        "dewPointC": -8.2,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121311",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-13 11:00:00",
+        "relativeHumidityPct": 62.0,
+        "temperatureC": -0.0,
+        "dewPointC": -6.4,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121312",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-13 12:00:00",
+        "relativeHumidityPct": 61.1,
+        "temperatureC": 0.4,
+        "dewPointC": -6.2,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121313",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-13 13:00:00",
+        "relativeHumidityPct": 60.4,
+        "temperatureC": 1.0,
+        "dewPointC": -5.8,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121314",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-13 14:00:00",
+        "relativeHumidityPct": 59.7,
+        "temperatureC": 1.7,
+        "dewPointC": -5.3,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121315",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-13 15:00:00",
+        "relativeHumidityPct": 59.1,
+        "temperatureC": 2.4,
+        "dewPointC": -4.8,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121316",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-13 16:00:00",
+        "relativeHumidityPct": 58.5,
+        "temperatureC": 3.1,
+        "dewPointC": -4.3,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121317",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-13 17:00:00",
+        "relativeHumidityPct": 57.8,
+        "temperatureC": 3.8,
+        "dewPointC": -3.8,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121318",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-13 18:00:00",
+        "relativeHumidityPct": 57.1,
+        "temperatureC": 4.4,
+        "dewPointC": -3.4,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121319",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-13 19:00:00",
+        "relativeHumidityPct": 53.6,
+        "temperatureC": 4.8,
+        "dewPointC": -3.8,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121320",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-13 20:00:00",
+        "relativeHumidityPct": 53.3,
+        "temperatureC": 5.1,
+        "dewPointC": -3.6,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121321",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-13 21:00:00",
+        "relativeHumidityPct": 52.8,
+        "temperatureC": 5.2,
+        "dewPointC": -3.7,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121322",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-13 22:00:00",
+        "relativeHumidityPct": 52.1,
+        "temperatureC": 5.1,
+        "dewPointC": -3.9,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121323",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-13 23:00:00",
+        "relativeHumidityPct": 51.3,
+        "temperatureC": 4.8,
+        "dewPointC": -4.4,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121400",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-14 00:00:00",
+        "relativeHumidityPct": 50.5,
+        "temperatureC": 4.4,
+        "dewPointC": -5.0,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121401",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-14 01:00:00",
+        "relativeHumidityPct": 49.7,
+        "temperatureC": 3.8,
+        "dewPointC": -5.8,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121402",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-14 02:00:00",
+        "relativeHumidityPct": 48.9,
+        "temperatureC": 3.1,
+        "dewPointC": -6.6,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121403",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-14 03:00:00",
+        "relativeHumidityPct": 48.2,
+        "temperatureC": 2.4,
+        "dewPointC": -7.5,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121404",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-14 04:00:00",
+        "relativeHumidityPct": 47.7,
+        "temperatureC": 1.7,
+        "dewPointC": -8.2,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      },
+      {
+        "uid": "HUM-PA-2026121405",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-14 05:00:00",
+        "relativeHumidityPct": 47.4,
+        "temperatureC": 1.0,
+        "dewPointC": -9.0,
+        "riskStatus": "Normal",
+        "source": "Harrisburg Winter Storm Scenario (Bonus Dataset)"
+      }
+    ],
+    "humidityLiveSeries": [
+      {
+        "uid": "OM-PA-202612080000",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-08 00:00:00",
+        "relativeHumidityPct": 51.0,
+        "temperatureC": 4.0,
+        "dewPointC": -5.2,
+        "riskStatus": "Normal",
+        "source": "Open-Meteo Live Forecast (Harrisburg PA)"
+      },
+      {
+        "uid": "OM-PA-202612080100",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-08 01:00:00",
+        "relativeHumidityPct": 53.0,
+        "temperatureC": 3.6,
+        "dewPointC": -5.1,
+        "riskStatus": "Normal",
+        "source": "Open-Meteo Live Forecast (Harrisburg PA)"
+      },
+      {
+        "uid": "OM-PA-202612080200",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-08 02:00:00",
+        "relativeHumidityPct": 55.0,
+        "temperatureC": 2.9,
+        "dewPointC": -5.3,
+        "riskStatus": "Normal",
+        "source": "Open-Meteo Live Forecast (Harrisburg PA)"
+      },
+      {
+        "uid": "OM-PA-202612080300",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-08 03:00:00",
+        "relativeHumidityPct": 54.0,
+        "temperatureC": 2.5,
+        "dewPointC": -5.9,
+        "riskStatus": "Normal",
+        "source": "Open-Meteo Live Forecast (Harrisburg PA)"
+      },
+      {
+        "uid": "OM-PA-202612080400",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-08 04:00:00",
+        "relativeHumidityPct": 59.0,
+        "temperatureC": 1.7,
+        "dewPointC": -5.5,
+        "riskStatus": "Normal",
+        "source": "Open-Meteo Live Forecast (Harrisburg PA)"
+      },
+      {
+        "uid": "OM-PA-202612080500",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-08 05:00:00",
+        "relativeHumidityPct": 60.0,
+        "temperatureC": 1.3,
+        "dewPointC": -5.7,
+        "riskStatus": "Normal",
+        "source": "Open-Meteo Live Forecast (Harrisburg PA)"
+      },
+      {
+        "uid": "OM-PA-202612080600",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-08 06:00:00",
+        "relativeHumidityPct": 66.0,
+        "temperatureC": 0.8,
+        "dewPointC": -4.9,
+        "riskStatus": "Elevated",
+        "source": "Open-Meteo Live Forecast (Harrisburg PA)"
+      },
+      {
+        "uid": "OM-PA-202612080700",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-08 07:00:00",
+        "relativeHumidityPct": 70.0,
+        "temperatureC": 0.1,
+        "dewPointC": -4.7,
+        "riskStatus": "Elevated",
+        "source": "Open-Meteo Live Forecast (Harrisburg PA)"
+      },
+      {
+        "uid": "OM-PA-202612080800",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-08 08:00:00",
+        "relativeHumidityPct": 71.0,
+        "temperatureC": 0.4,
+        "dewPointC": -4.3,
+        "riskStatus": "Elevated",
+        "source": "Open-Meteo Live Forecast (Harrisburg PA)"
+      },
+      {
+        "uid": "OM-PA-202612080900",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-08 09:00:00",
+        "relativeHumidityPct": 60.0,
+        "temperatureC": 3.0,
+        "dewPointC": -4.0,
+        "riskStatus": "Normal",
+        "source": "Open-Meteo Live Forecast (Harrisburg PA)"
+      },
+      {
+        "uid": "OM-PA-202612081000",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-08 10:00:00",
+        "relativeHumidityPct": 51.0,
+        "temperatureC": 5.1,
+        "dewPointC": -4.3,
+        "riskStatus": "Normal",
+        "source": "Open-Meteo Live Forecast (Harrisburg PA)"
+      },
+      {
+        "uid": "OM-PA-202612081100",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-08 11:00:00",
+        "relativeHumidityPct": 49.0,
+        "temperatureC": 6.3,
+        "dewPointC": -3.7,
+        "riskStatus": "Normal",
+        "source": "Open-Meteo Live Forecast (Harrisburg PA)"
+      },
+      {
+        "uid": "OM-PA-202612081200",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-08 12:00:00",
+        "relativeHumidityPct": 47.0,
+        "temperatureC": 7.5,
+        "dewPointC": -3.1,
+        "riskStatus": "Normal",
+        "source": "Open-Meteo Live Forecast (Harrisburg PA)"
+      },
+      {
+        "uid": "OM-PA-202612081300",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-08 13:00:00",
+        "relativeHumidityPct": 42.0,
+        "temperatureC": 8.6,
+        "dewPointC": -3.6,
+        "riskStatus": "Normal",
+        "source": "Open-Meteo Live Forecast (Harrisburg PA)"
+      },
+      {
+        "uid": "OM-PA-202612081400",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-08 14:00:00",
+        "relativeHumidityPct": 39.0,
+        "temperatureC": 9.3,
+        "dewPointC": -4.0,
+        "riskStatus": "Normal",
+        "source": "Open-Meteo Live Forecast (Harrisburg PA)"
+      },
+      {
+        "uid": "OM-PA-202612081500",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-08 15:00:00",
+        "relativeHumidityPct": 39.0,
+        "temperatureC": 9.8,
+        "dewPointC": -3.5,
+        "riskStatus": "Normal",
+        "source": "Open-Meteo Live Forecast (Harrisburg PA)"
+      },
+      {
+        "uid": "OM-PA-202612081600",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-08 16:00:00",
+        "relativeHumidityPct": 37.0,
+        "temperatureC": 9.4,
+        "dewPointC": -4.6,
+        "riskStatus": "Normal",
+        "source": "Open-Meteo Live Forecast (Harrisburg PA)"
+      },
+      {
+        "uid": "OM-PA-202612081700",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-08 17:00:00",
+        "relativeHumidityPct": 42.0,
+        "temperatureC": 7.1,
+        "dewPointC": -5.0,
+        "riskStatus": "Normal",
+        "source": "Open-Meteo Live Forecast (Harrisburg PA)"
+      },
+      {
+        "uid": "OM-PA-202612081800",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-08 18:00:00",
+        "relativeHumidityPct": 46.0,
+        "temperatureC": 5.6,
+        "dewPointC": -5.2,
+        "riskStatus": "Normal",
+        "source": "Open-Meteo Live Forecast (Harrisburg PA)"
+      },
+      {
+        "uid": "OM-PA-202612081900",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-08 19:00:00",
+        "relativeHumidityPct": 50.0,
+        "temperatureC": 4.4,
+        "dewPointC": -5.1,
+        "riskStatus": "Normal",
+        "source": "Open-Meteo Live Forecast (Harrisburg PA)"
+      },
+      {
+        "uid": "OM-PA-202612082000",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-08 20:00:00",
+        "relativeHumidityPct": 52.0,
+        "temperatureC": 3.5,
+        "dewPointC": -5.5,
+        "riskStatus": "Normal",
+        "source": "Open-Meteo Live Forecast (Harrisburg PA)"
+      },
+      {
+        "uid": "OM-PA-202612082100",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-08 21:00:00",
+        "relativeHumidityPct": 54.0,
+        "temperatureC": 2.9,
+        "dewPointC": -5.5,
+        "riskStatus": "Normal",
+        "source": "Open-Meteo Live Forecast (Harrisburg PA)"
+      },
+      {
+        "uid": "OM-PA-202612082200",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-08 22:00:00",
+        "relativeHumidityPct": 56.0,
+        "temperatureC": 2.3,
+        "dewPointC": -5.6,
+        "riskStatus": "Normal",
+        "source": "Open-Meteo Live Forecast (Harrisburg PA)"
+      },
+      {
+        "uid": "OM-PA-202612082300",
+        "locationId": "LOC-WARE-001",
+        "observedAt": "2026-12-08 23:00:00",
+        "relativeHumidityPct": 61.0,
+        "temperatureC": 1.7,
+        "dewPointC": -5.0,
+        "riskStatus": "Normal",
+        "source": "Open-Meteo Live Forecast (Harrisburg PA)"
+      }
+    ],
+    "issues": [
+      {
+        "uid": "HUM-LOC-WARE-001-HUM-PA-2026121220",
+        "severity": 1,
+        "status": "open",
+        "triggerType": "KPI",
+        "triggerObjectId": "WarehouseHumidityRisk",
+        "impactedObjectType": "Location",
+        "impactedObjectId": "LOC-WARE-001",
+        "description": "Winter storm humidity alert at CrunchCo Distribution Center (Harrisburg, PA): peak 84.0% RH at 2026-12-12 20:00:00 (17 critical hours >= 75% RH). Soft baked goods (Butter Sugar Cookies, Gingerbread Cookies) and Candy Canes at moisture risk.",
+        "recommendedAction": "Enable warehouse dehumidifiers in Bay B/C, seal loading dock drafts, and prioritize FEFO packing for soft cookie lots."
+      },
+      {
+        "uid": "SUP-OTD-SUP-0001",
+        "severity": 2,
+        "status": "open",
+        "triggerType": "KPI",
+        "triggerObjectId": "CrunchCoSupplierLateShipments",
+        "impactedObjectType": "Supplier",
+        "impactedObjectId": "SUP-0001",
+        "description": "North Pole Confections (SUP-0001) on-time delivery dropped to 55.6% (135 of 304 shipments late; avg +59.2h past committed date).",
+        "recommendedAction": "Escalate 13 in-transit shipments with North Pole Confections and shift urgent POs to Cocoa Ridge Chocolatiers (67.0% OTD)."
+      },
+      {
+        "uid": "SUP-OTD-SUP-0002",
+        "severity": 2,
+        "status": "open",
+        "triggerType": "KPI",
+        "triggerObjectId": "CrunchCoSupplierLateShipments",
+        "impactedObjectType": "Supplier",
+        "impactedObjectId": "SUP-0002",
+        "description": "Golden Oven Bakery (SUP-0002) on-time delivery dropped to 56.5% (127 of 292 shipments late; avg +57.6h past committed date).",
+        "recommendedAction": "Escalate 21 in-transit shipments with Golden Oven Bakery and shift urgent POs to Cocoa Ridge Chocolatiers (67.0% OTD)."
+      },
+      {
+        "uid": "SUP-OTD-SUP-0005",
+        "severity": 2,
+        "status": "open",
+        "triggerType": "KPI",
+        "triggerObjectId": "CrunchCoSupplierLateShipments",
+        "impactedObjectType": "Supplier",
+        "impactedObjectId": "SUP-0005",
+        "description": "Prairie Crunch Snacks (SUP-0005) on-time delivery dropped to 57.3% (114 of 267 shipments late; avg +57.7h past committed date).",
+        "recommendedAction": "Escalate 18 in-transit shipments with Prairie Crunch Snacks and shift urgent POs to Cocoa Ridge Chocolatiers (67.0% OTD)."
+      },
+      {
+        "uid": "INV-EXPIRED-QUARANTINE",
+        "severity": 2,
+        "status": "open",
+        "triggerType": "FEFO",
+        "triggerObjectId": "NextExpiringLotAPI",
+        "impactedObjectType": "ProductInventory",
+        "impactedObjectId": "LOC-WARE-001",
+        "description": "7 SKUs hold 5,091 expired units on the floor as of 2026-12-11: Gingerbread Cookies (10 ct) (320), Milk Chocolate Truffles (12 ct) (340), Dark Chocolate Santas (350), Caramel Popcorn Tin (1815).",
+        "recommendedAction": "Quarantine expired lots immediately; packers must pull exclusively from /api/crunchco/v1/inventory/next-expiring/{sku}."
+      }
+    ],
+    "scoConnected": true,
+    "scoLiveKpis": {
+      "CrunchCoSupplierOTDPct": {
+        "label": "kpi",
+        "value": 60,
+        "details": {
+          "rawValue": 994,
+          "baseValue": 1667
+        }
+      },
+      "CrunchCoSupplierLateShipments": {
+        "label": "kpi",
+        "value": 673
+      },
+      "WarehouseHumidityRisk": {
+        "label": "kpi",
+        "value": 13
+      }
+    }
+  },
+  "fefoByProduct": {
+    "PART001": {
+      "productId": "PART001",
+      "asOfDate": "2026-12-11",
+      "minShelfDays": 21,
+      "productName": "Candy Canes (12 ct)",
+      "category": "Candy",
+      "minShippableExpirationDate": "2027-01-01",
+      "status": "OK",
+      "nextExpiringShippableLot": {
+        "lotId": "179458b8-4e8d-4c9a-9d5d-e45fe68c8012",
+        "locationId": "LOC-WARE-001",
+        "quantity": 10,
+        "uom": "Each",
+        "expirationDate": "2028-01-14",
+        "daysRemaining": 399
+      },
+      "summary": {
+        "shippableLots": 7,
+        "shippableQuantity": 70,
+        "tooSoonLots": 0,
+        "tooSoonQuantity": 0,
+        "expiredLots": 0,
+        "expiredQuantity": 0
+      },
+      "skippedLots": [],
+      "source": "InterSystems IRIS ObjectScript (CrunchCo.Util.FefoUtil)",
+      "usedInBaskets": [
+        {
+          "basketId": "PROD002",
+          "basketName": "Peppermint Lovers Basket",
+          "qtyPerBasket": 2.0
+        },
+        {
+          "basketId": "PROD004",
+          "basketName": "Gingerbread House Kit Basket",
+          "qtyPerBasket": 1.0
+        },
+        {
+          "basketId": "PROD007",
+          "basketName": "Winter Wonderland Grand Basket",
+          "qtyPerBasket": 2.0
+        }
+      ]
+    },
+    "PART002": {
+      "productId": "PART002",
+      "asOfDate": "2026-12-11",
+      "minShelfDays": 21,
+      "productName": "Peppermint Bark (8 oz)",
+      "category": "Candy",
+      "minShippableExpirationDate": "2027-01-01",
+      "status": "OK",
+      "nextExpiringShippableLot": {
+        "lotId": "1c9129bd-4003-4e36-a232-46e49e7400e1",
+        "locationId": "LOC-WARE-001",
+        "quantity": 1560,
+        "uom": "Each",
+        "expirationDate": "2027-01-02",
+        "daysRemaining": 22
+      },
+      "summary": {
+        "shippableLots": 3,
+        "shippableQuantity": 3970,
+        "tooSoonLots": 3,
+        "tooSoonQuantity": 3889,
+        "expiredLots": 0,
+        "expiredQuantity": 0
+      },
+      "skippedLots": [
+        {
+          "lotId": "b271d9a8-01cf-4d66-9bd3-0adbbcc15ae0",
+          "locationId": "LOC-WARE-001",
+          "quantity": 2239,
+          "expirationDate": "2026-12-15",
+          "daysRemaining": 4,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "aa0ef143-55cf-4cc0-9ff9-34636c87420a",
+          "locationId": "LOC-WARE-001",
+          "quantity": 480,
+          "expirationDate": "2026-12-17",
+          "daysRemaining": 6,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "6af9dd79-b896-4e12-8301-c935b6b131c2",
+          "locationId": "LOC-WARE-001",
+          "quantity": 1170,
+          "expirationDate": "2026-12-30",
+          "daysRemaining": 19,
+          "reason": "expiring_within_min_shelf_window"
+        }
+      ],
+      "source": "InterSystems IRIS ObjectScript (CrunchCo.Util.FefoUtil)",
+      "usedInBaskets": [
+        {
+          "basketId": "PROD002",
+          "basketName": "Peppermint Lovers Basket",
+          "qtyPerBasket": 1.0
+        },
+        {
+          "basketId": "PROD003",
+          "basketName": "Chocolate Deluxe Basket",
+          "qtyPerBasket": 1.0
+        }
+      ]
+    },
+    "PART003": {
+      "productId": "PART003",
+      "asOfDate": "2026-12-11",
+      "minShelfDays": 21,
+      "productName": "Butter Sugar Cookies (12 ct)",
+      "category": "Cookies",
+      "minShippableExpirationDate": "2027-01-01",
+      "status": "OK",
+      "nextExpiringShippableLot": {
+        "lotId": "111f92ef-a269-4ef6-8e60-475015b0d418",
+        "locationId": "LOC-WARE-001",
+        "quantity": 2960,
+        "uom": "Each",
+        "expirationDate": "2027-01-11",
+        "daysRemaining": 31
+      },
+      "summary": {
+        "shippableLots": 3,
+        "shippableQuantity": 9400,
+        "tooSoonLots": 5,
+        "tooSoonQuantity": 18894,
+        "expiredLots": 0,
+        "expiredQuantity": 0
+      },
+      "skippedLots": [
+        {
+          "lotId": "d9abe5f0-6cc5-4c2d-afac-3991f6893ea7",
+          "locationId": "LOC-WARE-001",
+          "quantity": 1690,
+          "expirationDate": "2026-12-14",
+          "daysRemaining": 3,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "b4c03ccd-0a2f-438b-a705-6af6affe96d9",
+          "locationId": "LOC-WARE-001",
+          "quantity": 3570,
+          "expirationDate": "2026-12-16",
+          "daysRemaining": 5,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "6e74476b-571d-4c1e-80ab-bf16ab94242b",
+          "locationId": "LOC-WARE-001",
+          "quantity": 3910,
+          "expirationDate": "2026-12-19",
+          "daysRemaining": 8,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "617fcb27-461d-4501-8e32-82b72ba26f21",
+          "locationId": "LOC-WARE-001",
+          "quantity": 6164,
+          "expirationDate": "2026-12-24",
+          "daysRemaining": 13,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "d61bd1d9-3f64-48e8-8843-749a94ad4cf9",
+          "locationId": "LOC-WARE-001",
+          "quantity": 3560,
+          "expirationDate": "2026-12-27",
+          "daysRemaining": 16,
+          "reason": "expiring_within_min_shelf_window"
+        }
+      ],
+      "source": "InterSystems IRIS ObjectScript (CrunchCo.Util.FefoUtil)",
+      "usedInBaskets": [
+        {
+          "basketId": "PROD001",
+          "basketName": "Classic Holiday Cookie Basket",
+          "qtyPerBasket": 2.0
+        },
+        {
+          "basketId": "PROD007",
+          "basketName": "Winter Wonderland Grand Basket",
+          "qtyPerBasket": 1.0
+        },
+        {
+          "basketId": "PROD008",
+          "basketName": "Office Party Sharing Tray",
+          "qtyPerBasket": 3.0
+        }
+      ]
+    },
+    "PART004": {
+      "productId": "PART004",
+      "asOfDate": "2026-12-11",
+      "minShelfDays": 21,
+      "productName": "Gingerbread Cookies (10 ct)",
+      "category": "Cookies",
+      "minShippableExpirationDate": "2027-01-01",
+      "status": "OK",
+      "nextExpiringShippableLot": {
+        "lotId": "7c6c1fec-05e8-4c04-864c-c1be8d6d942e",
+        "locationId": "LOC-WARE-001",
+        "quantity": 93,
+        "uom": "Each",
+        "expirationDate": "2027-01-04",
+        "daysRemaining": 24
+      },
+      "summary": {
+        "shippableLots": 4,
+        "shippableQuantity": 233,
+        "tooSoonLots": 4,
+        "tooSoonQuantity": 160,
+        "expiredLots": 1,
+        "expiredQuantity": 320
+      },
+      "skippedLots": [
+        {
+          "lotId": "dfed08d5-0030-47df-8786-98d6baad9e6b",
+          "locationId": "LOC-WARE-001",
+          "quantity": 320,
+          "expirationDate": "2026-11-30",
+          "daysRemaining": -11,
+          "reason": "expired"
+        },
+        {
+          "lotId": "79a7fc07-8c2b-4077-966e-62aa595adb0b",
+          "locationId": "LOC-WARE-001",
+          "quantity": 30,
+          "expirationDate": "2026-12-15",
+          "daysRemaining": 4,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "aaa39af4-e716-4e5a-a25f-afe48f412ea7",
+          "locationId": "LOC-WARE-001",
+          "quantity": 30,
+          "expirationDate": "2026-12-20",
+          "daysRemaining": 9,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "efcbef4a-6fc6-46fc-babc-2ad17dda4c44",
+          "locationId": "LOC-WARE-001",
+          "quantity": 30,
+          "expirationDate": "2026-12-24",
+          "daysRemaining": 13,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "d205327a-20e4-4eb7-a7a7-1fb601614e7a",
+          "locationId": "LOC-WARE-001",
+          "quantity": 70,
+          "expirationDate": "2027-01-01",
+          "daysRemaining": 21,
+          "reason": "expiring_within_min_shelf_window"
+        }
+      ],
+      "source": "InterSystems IRIS ObjectScript (CrunchCo.Util.FefoUtil)",
+      "usedInBaskets": [
+        {
+          "basketId": "PROD001",
+          "basketName": "Classic Holiday Cookie Basket",
+          "qtyPerBasket": 1.0
+        },
+        {
+          "basketId": "PROD004",
+          "basketName": "Gingerbread House Kit Basket",
+          "qtyPerBasket": 1.0
+        },
+        {
+          "basketId": "PROD008",
+          "basketName": "Office Party Sharing Tray",
+          "qtyPerBasket": 3.0
+        }
+      ]
+    },
+    "PART005": {
+      "productId": "PART005",
+      "asOfDate": "2026-12-11",
+      "minShelfDays": 21,
+      "productName": "Gingerbread House Kit",
+      "category": "Cookies",
+      "minShippableExpirationDate": "2027-01-01",
+      "status": "OK",
+      "nextExpiringShippableLot": {
+        "lotId": "efc9a110-86dc-4a39-a477-10e2a92ae18d",
+        "locationId": "LOC-WARE-001",
+        "quantity": 210,
+        "uom": "Each",
+        "expirationDate": "2027-01-09",
+        "daysRemaining": 29
+      },
+      "summary": {
+        "shippableLots": 3,
+        "shippableQuantity": 480,
+        "tooSoonLots": 4,
+        "tooSoonQuantity": 1116,
+        "expiredLots": 0,
+        "expiredQuantity": 0
+      },
+      "skippedLots": [
+        {
+          "lotId": "12f442c5-fa84-4a33-afa6-1f2d7e4aca76",
+          "locationId": "LOC-WARE-001",
+          "quantity": 170,
+          "expirationDate": "2026-12-20",
+          "daysRemaining": 9,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "ac487060-81b5-4e2c-813f-4ff3fc3dac7c",
+          "locationId": "LOC-WARE-001",
+          "quantity": 110,
+          "expirationDate": "2026-12-24",
+          "daysRemaining": 13,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "e69bcf01-c321-4b5d-89d9-87aad3b5dbab",
+          "locationId": "LOC-WARE-001",
+          "quantity": 300,
+          "expirationDate": "2026-12-25",
+          "daysRemaining": 14,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "219f15f8-b9b4-454e-a415-a8ce41812326",
+          "locationId": "LOC-WARE-001",
+          "quantity": 536,
+          "expirationDate": "2026-12-30",
+          "daysRemaining": 19,
+          "reason": "expiring_within_min_shelf_window"
+        }
+      ],
+      "source": "InterSystems IRIS ObjectScript (CrunchCo.Util.FefoUtil)",
+      "usedInBaskets": [
+        {
+          "basketId": "PROD004",
+          "basketName": "Gingerbread House Kit Basket",
+          "qtyPerBasket": 1.0
+        },
+        {
+          "basketId": "PROD007",
+          "basketName": "Winter Wonderland Grand Basket",
+          "qtyPerBasket": 1.0
+        }
+      ]
+    },
+    "PART006": {
+      "productId": "PART006",
+      "asOfDate": "2026-12-11",
+      "minShelfDays": 21,
+      "productName": "Shortbread Tin",
+      "category": "Cookies",
+      "minShippableExpirationDate": "2027-01-01",
+      "status": "OK",
+      "nextExpiringShippableLot": {
+        "lotId": "ff7cdb7c-2da2-42eb-978b-c5a4f0ccee74",
+        "locationId": "LOC-WARE-001",
+        "quantity": 250,
+        "uom": "Each",
+        "expirationDate": "2027-01-10",
+        "daysRemaining": 30
+      },
+      "summary": {
+        "shippableLots": 5,
+        "shippableQuantity": 2670,
+        "tooSoonLots": 3,
+        "tooSoonQuantity": 2849,
+        "expiredLots": 0,
+        "expiredQuantity": 0
+      },
+      "skippedLots": [
+        {
+          "lotId": "372c1c4a-8e8c-4073-8847-c591e4355023",
+          "locationId": "LOC-WARE-001",
+          "quantity": 780,
+          "expirationDate": "2026-12-19",
+          "daysRemaining": 8,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "91befc82-0db9-4f84-9598-06d004377434",
+          "locationId": "LOC-WARE-001",
+          "quantity": 920,
+          "expirationDate": "2026-12-24",
+          "daysRemaining": 13,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "6f26d1d3-4d7d-4430-ba80-458ca83ffc97",
+          "locationId": "LOC-WARE-001",
+          "quantity": 1149,
+          "expirationDate": "2026-12-30",
+          "daysRemaining": 19,
+          "reason": "expiring_within_min_shelf_window"
+        }
+      ],
+      "source": "InterSystems IRIS ObjectScript (CrunchCo.Util.FefoUtil)",
+      "usedInBaskets": [
+        {
+          "basketId": "PROD001",
+          "basketName": "Classic Holiday Cookie Basket",
+          "qtyPerBasket": 1.0
+        }
+      ]
+    },
+    "PART007": {
+      "productId": "PART007",
+      "asOfDate": "2026-12-11",
+      "minShelfDays": 21,
+      "productName": "Milk Chocolate Truffles (12 ct)",
+      "category": "Chocolate",
+      "minShippableExpirationDate": "2027-01-01",
+      "status": "OK",
+      "nextExpiringShippableLot": {
+        "lotId": "0ffff886-2f11-440c-838c-7936e1f4c0b0",
+        "locationId": "LOC-WARE-001",
+        "quantity": 1880,
+        "uom": "Each",
+        "expirationDate": "2027-01-11",
+        "daysRemaining": 31
+      },
+      "summary": {
+        "shippableLots": 4,
+        "shippableQuantity": 11568,
+        "tooSoonLots": 3,
+        "tooSoonQuantity": 5780,
+        "expiredLots": 1,
+        "expiredQuantity": 340
+      },
+      "skippedLots": [
+        {
+          "lotId": "66e22b76-1e59-46c1-be83-8b60328491aa",
+          "locationId": "LOC-WARE-001",
+          "quantity": 340,
+          "expirationDate": "2026-11-24",
+          "daysRemaining": -17,
+          "reason": "expired"
+        },
+        {
+          "lotId": "9612fc25-401d-498f-b75f-c62dbed51d5f",
+          "locationId": "LOC-WARE-001",
+          "quantity": 1260,
+          "expirationDate": "2026-12-21",
+          "daysRemaining": 10,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "7f939b4c-7e62-456d-ab81-94b1ffde2dbd",
+          "locationId": "LOC-WARE-001",
+          "quantity": 1620,
+          "expirationDate": "2026-12-25",
+          "daysRemaining": 14,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "9127f772-062b-4f2c-a565-ae0f5d76edcf",
+          "locationId": "LOC-WARE-001",
+          "quantity": 2900,
+          "expirationDate": "2027-01-01",
+          "daysRemaining": 21,
+          "reason": "expiring_within_min_shelf_window"
+        }
+      ],
+      "source": "InterSystems IRIS ObjectScript (CrunchCo.Util.FefoUtil)",
+      "usedInBaskets": [
+        {
+          "basketId": "PROD003",
+          "basketName": "Chocolate Deluxe Basket",
+          "qtyPerBasket": 2.0
+        },
+        {
+          "basketId": "PROD007",
+          "basketName": "Winter Wonderland Grand Basket",
+          "qtyPerBasket": 1.0
+        }
+      ]
+    },
+    "PART008": {
+      "productId": "PART008",
+      "asOfDate": "2026-12-11",
+      "minShelfDays": 21,
+      "productName": "Dark Chocolate Santas",
+      "category": "Chocolate",
+      "minShippableExpirationDate": "2027-01-01",
+      "status": "OK",
+      "nextExpiringShippableLot": {
+        "lotId": "992db0b1-e51d-49d3-8538-01541d1e12ad",
+        "locationId": "LOC-WARE-001",
+        "quantity": 60,
+        "uom": "Each",
+        "expirationDate": "2027-01-11",
+        "daysRemaining": 31
+      },
+      "summary": {
+        "shippableLots": 5,
+        "shippableQuantity": 380,
+        "tooSoonLots": 3,
+        "tooSoonQuantity": 240,
+        "expiredLots": 1,
+        "expiredQuantity": 350
+      },
+      "skippedLots": [
+        {
+          "lotId": "58cc1392-b482-4d1d-bb7c-0c4394c3bc79",
+          "locationId": "LOC-WARE-001",
+          "quantity": 350,
+          "expirationDate": "2026-12-09",
+          "daysRemaining": -2,
+          "reason": "expired"
+        },
+        {
+          "lotId": "9047ff54-6e7c-4f99-be67-ebf81e765573",
+          "locationId": "LOC-WARE-001",
+          "quantity": 40,
+          "expirationDate": "2026-12-20",
+          "daysRemaining": 9,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "78539c80-7427-4b78-890f-603a3026f17e",
+          "locationId": "LOC-WARE-001",
+          "quantity": 100,
+          "expirationDate": "2026-12-21",
+          "daysRemaining": 10,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "11d03c9b-6b43-4bb8-a9fb-47d44b40880c",
+          "locationId": "LOC-WARE-001",
+          "quantity": 100,
+          "expirationDate": "2026-12-24",
+          "daysRemaining": 13,
+          "reason": "expiring_within_min_shelf_window"
+        }
+      ],
+      "source": "InterSystems IRIS ObjectScript (CrunchCo.Util.FefoUtil)",
+      "usedInBaskets": [
+        {
+          "basketId": "PROD003",
+          "basketName": "Chocolate Deluxe Basket",
+          "qtyPerBasket": 3.0
+        },
+        {
+          "basketId": "PROD008",
+          "basketName": "Office Party Sharing Tray",
+          "qtyPerBasket": 4.0
+        }
+      ]
+    },
+    "PART009": {
+      "productId": "PART009",
+      "asOfDate": "2026-12-11",
+      "minShelfDays": 21,
+      "productName": "Hot Cocoa Mix (6 pk)",
+      "category": "Beverage",
+      "minShippableExpirationDate": "2027-01-01",
+      "status": "OK",
+      "nextExpiringShippableLot": {
+        "lotId": "51ca52a8-a489-4d56-87fe-01083852c8cb",
+        "locationId": "LOC-WARE-001",
+        "quantity": 300,
+        "uom": "Each",
+        "expirationDate": "2027-01-24",
+        "daysRemaining": 44
+      },
+      "summary": {
+        "shippableLots": 2,
+        "shippableQuantity": 1762,
+        "tooSoonLots": 5,
+        "tooSoonQuantity": 3760,
+        "expiredLots": 0,
+        "expiredQuantity": 0
+      },
+      "skippedLots": [
+        {
+          "lotId": "4bea335e-fbc7-4961-906f-ada1b31ca591",
+          "locationId": "LOC-WARE-001",
+          "quantity": 710,
+          "expirationDate": "2026-12-14",
+          "daysRemaining": 3,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "5cc8336b-c63e-4ee7-a835-402494662d5b",
+          "locationId": "LOC-WARE-001",
+          "quantity": 730,
+          "expirationDate": "2026-12-15",
+          "daysRemaining": 4,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "ac8dd60e-20c5-4f16-ab88-2d065a8e9d97",
+          "locationId": "LOC-WARE-001",
+          "quantity": 1170,
+          "expirationDate": "2026-12-23",
+          "daysRemaining": 12,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "c9931443-42d0-4ca0-8f71-3559bae06872",
+          "locationId": "LOC-WARE-001",
+          "quantity": 480,
+          "expirationDate": "2026-12-28",
+          "daysRemaining": 17,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "091494d5-886c-4bf4-8871-bca5096200f8",
+          "locationId": "LOC-WARE-001",
+          "quantity": 670,
+          "expirationDate": "2026-12-29",
+          "daysRemaining": 18,
+          "reason": "expiring_within_min_shelf_window"
+        }
+      ],
+      "source": "InterSystems IRIS ObjectScript (CrunchCo.Util.FefoUtil)",
+      "usedInBaskets": [
+        {
+          "basketId": "PROD001",
+          "basketName": "Classic Holiday Cookie Basket",
+          "qtyPerBasket": 1.0
+        },
+        {
+          "basketId": "PROD002",
+          "basketName": "Peppermint Lovers Basket",
+          "qtyPerBasket": 1.0
+        },
+        {
+          "basketId": "PROD006",
+          "basketName": "Fireside Snack Box",
+          "qtyPerBasket": 1.0
+        }
+      ]
+    },
+    "PART010": {
+      "productId": "PART010",
+      "asOfDate": "2026-12-11",
+      "minShelfDays": 21,
+      "productName": "Roasted Cinnamon Almonds (8 oz)",
+      "category": "Nuts",
+      "minShippableExpirationDate": "2027-01-01",
+      "status": "OK",
+      "nextExpiringShippableLot": {
+        "lotId": "6742eed0-28ce-41d8-9e13-4f691b079fe2",
+        "locationId": "LOC-WARE-001",
+        "quantity": 1804,
+        "uom": "Each",
+        "expirationDate": "2027-01-03",
+        "daysRemaining": 23
+      },
+      "summary": {
+        "shippableLots": 3,
+        "shippableQuantity": 2934,
+        "tooSoonLots": 3,
+        "tooSoonQuantity": 2700,
+        "expiredLots": 0,
+        "expiredQuantity": 0
+      },
+      "skippedLots": [
+        {
+          "lotId": "a57fa712-6efe-44ee-8478-ef4e90124053",
+          "locationId": "LOC-WARE-001",
+          "quantity": 410,
+          "expirationDate": "2026-12-12",
+          "daysRemaining": 1,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "03e8cb54-41fb-44b2-ab0d-889da81de0ee",
+          "locationId": "LOC-WARE-001",
+          "quantity": 920,
+          "expirationDate": "2026-12-20",
+          "daysRemaining": 9,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "798109d2-c945-4a27-8eea-3447bd83a53c",
+          "locationId": "LOC-WARE-001",
+          "quantity": 1370,
+          "expirationDate": "2026-12-21",
+          "daysRemaining": 10,
+          "reason": "expiring_within_min_shelf_window"
+        }
+      ],
+      "source": "InterSystems IRIS ObjectScript (CrunchCo.Util.FefoUtil)",
+      "usedInBaskets": [
+        {
+          "basketId": "PROD005",
+          "basketName": "Nutcracker Nut Sampler",
+          "qtyPerBasket": 1.0
+        }
+      ]
+    },
+    "PART011": {
+      "productId": "PART011",
+      "asOfDate": "2026-12-11",
+      "minShelfDays": 21,
+      "productName": "Honey Roasted Cashews (8 oz)",
+      "category": "Nuts",
+      "minShippableExpirationDate": "2027-01-01",
+      "status": "OK",
+      "nextExpiringShippableLot": {
+        "lotId": "d7fe2bac-d18e-4feb-a9cf-f26c2849e6ab",
+        "locationId": "LOC-WARE-001",
+        "quantity": 190,
+        "uom": "Each",
+        "expirationDate": "2027-01-06",
+        "daysRemaining": 26
+      },
+      "summary": {
+        "shippableLots": 3,
+        "shippableQuantity": 860,
+        "tooSoonLots": 5,
+        "tooSoonQuantity": 2069,
+        "expiredLots": 0,
+        "expiredQuantity": 0
+      },
+      "skippedLots": [
+        {
+          "lotId": "04eed56e-0e33-4aa9-bd47-4cc52f112c60",
+          "locationId": "LOC-WARE-001",
+          "quantity": 240,
+          "expirationDate": "2026-12-14",
+          "daysRemaining": 3,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "f513cf3c-7caf-49ca-8d4e-e3014ebcacee",
+          "locationId": "LOC-WARE-001",
+          "quantity": 500,
+          "expirationDate": "2026-12-18",
+          "daysRemaining": 7,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "9a647667-7e04-4418-9eb0-6eacf0be926c",
+          "locationId": "LOC-WARE-001",
+          "quantity": 250,
+          "expirationDate": "2026-12-19",
+          "daysRemaining": 8,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "ac782548-74a1-4cab-b3b1-65c394432361",
+          "locationId": "LOC-WARE-001",
+          "quantity": 669,
+          "expirationDate": "2026-12-20",
+          "daysRemaining": 9,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "d087019c-c6c4-44d6-816a-ec3ab223000a",
+          "locationId": "LOC-WARE-001",
+          "quantity": 410,
+          "expirationDate": "2027-01-01",
+          "daysRemaining": 21,
+          "reason": "expiring_within_min_shelf_window"
+        }
+      ],
+      "source": "InterSystems IRIS ObjectScript (CrunchCo.Util.FefoUtil)",
+      "usedInBaskets": [
+        {
+          "basketId": "PROD005",
+          "basketName": "Nutcracker Nut Sampler",
+          "qtyPerBasket": 1.0
+        }
+      ]
+    },
+    "PART012": {
+      "productId": "PART012",
+      "asOfDate": "2026-12-11",
+      "minShelfDays": 21,
+      "productName": "Mixed Holiday Nuts (16 oz)",
+      "category": "Nuts",
+      "minShippableExpirationDate": "2027-01-01",
+      "status": "OK",
+      "nextExpiringShippableLot": {
+        "lotId": "8cd72e81-7c4b-453c-bb15-e2a4f21740c0",
+        "locationId": "LOC-WARE-001",
+        "quantity": 810,
+        "uom": "Each",
+        "expirationDate": "2027-01-05",
+        "daysRemaining": 25
+      },
+      "summary": {
+        "shippableLots": 4,
+        "shippableQuantity": 3947,
+        "tooSoonLots": 4,
+        "tooSoonQuantity": 3850,
+        "expiredLots": 0,
+        "expiredQuantity": 0
+      },
+      "skippedLots": [
+        {
+          "lotId": "5f3a8f3d-4b61-4061-89aa-14f6debeba6b",
+          "locationId": "LOC-WARE-001",
+          "quantity": 1080,
+          "expirationDate": "2026-12-17",
+          "daysRemaining": 6,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "071a5339-acf0-4a8d-a46a-041678684f96",
+          "locationId": "LOC-WARE-001",
+          "quantity": 690,
+          "expirationDate": "2026-12-18",
+          "daysRemaining": 7,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "9f11feae-5fa5-4333-9b6c-d062d507f7c7",
+          "locationId": "LOC-WARE-001",
+          "quantity": 1060,
+          "expirationDate": "2026-12-19",
+          "daysRemaining": 8,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "cd93a7ec-1e7f-43c8-846a-72e93c37582c",
+          "locationId": "LOC-WARE-001",
+          "quantity": 1020,
+          "expirationDate": "2026-12-23",
+          "daysRemaining": 12,
+          "reason": "expiring_within_min_shelf_window"
+        }
+      ],
+      "source": "InterSystems IRIS ObjectScript (CrunchCo.Util.FefoUtil)",
+      "usedInBaskets": [
+        {
+          "basketId": "PROD005",
+          "basketName": "Nutcracker Nut Sampler",
+          "qtyPerBasket": 1.0
+        },
+        {
+          "basketId": "PROD007",
+          "basketName": "Winter Wonderland Grand Basket",
+          "qtyPerBasket": 1.0
+        }
+      ]
+    },
+    "PART013": {
+      "productId": "PART013",
+      "asOfDate": "2026-12-11",
+      "minShelfDays": 21,
+      "productName": "Caramel Popcorn Tin",
+      "category": "Snacks",
+      "minShippableExpirationDate": "2027-01-01",
+      "status": "OK",
+      "nextExpiringShippableLot": {
+        "lotId": "6d9a80a5-f2c8-484d-b9bd-c040b7e480ee",
+        "locationId": "LOC-WARE-001",
+        "quantity": 360,
+        "uom": "Each",
+        "expirationDate": "2027-01-11",
+        "daysRemaining": 31
+      },
+      "summary": {
+        "shippableLots": 3,
+        "shippableQuantity": 2040,
+        "tooSoonLots": 3,
+        "tooSoonQuantity": 2420,
+        "expiredLots": 2,
+        "expiredQuantity": 1815
+      },
+      "skippedLots": [
+        {
+          "lotId": "43f3edb1-4122-441e-9223-88f96cc8233c",
+          "locationId": "LOC-WARE-001",
+          "quantity": 1725,
+          "expirationDate": "2026-12-02",
+          "daysRemaining": -9,
+          "reason": "expired"
+        },
+        {
+          "lotId": "e4194691-d29f-4462-af47-aee8c0bc1c63",
+          "locationId": "LOC-WARE-001",
+          "quantity": 90,
+          "expirationDate": "2026-12-02",
+          "daysRemaining": -9,
+          "reason": "expired"
+        },
+        {
+          "lotId": "0f9327e6-0253-4692-9dc5-ce1d6618a2ff",
+          "locationId": "LOC-WARE-001",
+          "quantity": 610,
+          "expirationDate": "2026-12-15",
+          "daysRemaining": 4,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "e5846d51-0537-4111-a501-0ff8ccb43a35",
+          "locationId": "LOC-WARE-001",
+          "quantity": 1110,
+          "expirationDate": "2026-12-20",
+          "daysRemaining": 9,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "aacda98c-5e01-4441-8ce5-82e35a56b328",
+          "locationId": "LOC-WARE-001",
+          "quantity": 700,
+          "expirationDate": "2026-12-20",
+          "daysRemaining": 9,
+          "reason": "expiring_within_min_shelf_window"
+        }
+      ],
+      "source": "InterSystems IRIS ObjectScript (CrunchCo.Util.FefoUtil)",
+      "usedInBaskets": [
+        {
+          "basketId": "PROD006",
+          "basketName": "Fireside Snack Box",
+          "qtyPerBasket": 1.0
+        },
+        {
+          "basketId": "PROD007",
+          "basketName": "Winter Wonderland Grand Basket",
+          "qtyPerBasket": 1.0
+        }
+      ]
+    },
+    "PART014": {
+      "productId": "PART014",
+      "asOfDate": "2026-12-11",
+      "minShelfDays": 21,
+      "productName": "Cranberry Granola Bars (6 ct)",
+      "category": "Snacks",
+      "minShippableExpirationDate": "2027-01-01",
+      "status": "OK",
+      "nextExpiringShippableLot": {
+        "lotId": "05889868-3f55-44bb-983c-ad194380f269",
+        "locationId": "LOC-WARE-001",
+        "quantity": 950,
+        "uom": "Each",
+        "expirationDate": "2027-01-27",
+        "daysRemaining": 47
+      },
+      "summary": {
+        "shippableLots": 2,
+        "shippableQuantity": 1960,
+        "tooSoonLots": 5,
+        "tooSoonQuantity": 10742,
+        "expiredLots": 1,
+        "expiredQuantity": 270
+      },
+      "skippedLots": [
+        {
+          "lotId": "eddf1318-de95-4631-a79d-f3bf867212cc",
+          "locationId": "LOC-WARE-001",
+          "quantity": 270,
+          "expirationDate": "2026-12-09",
+          "daysRemaining": -2,
+          "reason": "expired"
+        },
+        {
+          "lotId": "553bfb64-4eef-457f-b389-9452a6f42a8e",
+          "locationId": "LOC-WARE-001",
+          "quantity": 2190,
+          "expirationDate": "2026-12-12",
+          "daysRemaining": 1,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "e551ded5-971f-4a5c-be07-88eefe988740",
+          "locationId": "LOC-WARE-001",
+          "quantity": 3152,
+          "expirationDate": "2026-12-14",
+          "daysRemaining": 3,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "f62c16b1-19c7-4881-965f-720a1879c41f",
+          "locationId": "LOC-WARE-001",
+          "quantity": 2210,
+          "expirationDate": "2026-12-17",
+          "daysRemaining": 6,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "799afb0e-c7aa-4a9a-bf02-7dbfe43f7bca",
+          "locationId": "LOC-WARE-001",
+          "quantity": 1920,
+          "expirationDate": "2026-12-19",
+          "daysRemaining": 8,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "a5103ad1-ee43-4e7b-91d6-f58a949624ac",
+          "locationId": "LOC-WARE-001",
+          "quantity": 1270,
+          "expirationDate": "2026-12-29",
+          "daysRemaining": 18,
+          "reason": "expiring_within_min_shelf_window"
+        }
+      ],
+      "source": "InterSystems IRIS ObjectScript (CrunchCo.Util.FefoUtil)",
+      "usedInBaskets": [
+        {
+          "basketId": "PROD006",
+          "basketName": "Fireside Snack Box",
+          "qtyPerBasket": 2.0
+        }
+      ]
+    },
+    "PART015": {
+      "productId": "PART015",
+      "asOfDate": "2026-12-11",
+      "minShelfDays": 21,
+      "productName": "Chocolate Covered Pretzels (8 oz)",
+      "category": "Snacks",
+      "minShippableExpirationDate": "2027-01-01",
+      "status": "OK",
+      "nextExpiringShippableLot": {
+        "lotId": "263260df-84be-437a-b740-1f8270d31c72",
+        "locationId": "LOC-WARE-001",
+        "quantity": 1650,
+        "uom": "Each",
+        "expirationDate": "2027-01-11",
+        "daysRemaining": 31
+      },
+      "summary": {
+        "shippableLots": 4,
+        "shippableQuantity": 8559,
+        "tooSoonLots": 2,
+        "tooSoonQuantity": 3810,
+        "expiredLots": 1,
+        "expiredQuantity": 230
+      },
+      "skippedLots": [
+        {
+          "lotId": "364c0237-587f-47e1-821e-b92595de7cc7",
+          "locationId": "LOC-WARE-001",
+          "quantity": 230,
+          "expirationDate": "2026-11-21",
+          "daysRemaining": -20,
+          "reason": "expired"
+        },
+        {
+          "lotId": "c66f134e-588d-4544-a63b-4d639076d743",
+          "locationId": "LOC-WARE-001",
+          "quantity": 1100,
+          "expirationDate": "2026-12-27",
+          "daysRemaining": 16,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "bf3594bd-e82b-4551-8ff8-2c4f4d874f87",
+          "locationId": "LOC-WARE-001",
+          "quantity": 2710,
+          "expirationDate": "2026-12-28",
+          "daysRemaining": 17,
+          "reason": "expiring_within_min_shelf_window"
+        }
+      ],
+      "source": "InterSystems IRIS ObjectScript (CrunchCo.Util.FefoUtil)",
+      "usedInBaskets": [
+        {
+          "basketId": "PROD003",
+          "basketName": "Chocolate Deluxe Basket",
+          "qtyPerBasket": 1.0
+        },
+        {
+          "basketId": "PROD006",
+          "basketName": "Fireside Snack Box",
+          "qtyPerBasket": 1.0
+        },
+        {
+          "basketId": "PROD008",
+          "basketName": "Office Party Sharing Tray",
+          "qtyPerBasket": 2.0
+        }
+      ]
+    },
+    "PART016": {
+      "productId": "PART016",
+      "asOfDate": "2026-12-11",
+      "minShelfDays": 21,
+      "productName": "Gift Basket & Wrap Set",
+      "category": "Packaging",
+      "minShippableExpirationDate": "2027-01-01",
+      "status": "OK",
+      "nextExpiringShippableLot": {
+        "lotId": "19c886cf-d4f4-49d1-9bdd-8bd3ce62d085",
+        "locationId": "LOC-WARE-001",
+        "quantity": 1280,
+        "uom": "Each",
+        "expirationDate": "2027-01-25",
+        "daysRemaining": 45
+      },
+      "summary": {
+        "shippableLots": 2,
+        "shippableQuantity": 2290,
+        "tooSoonLots": 2,
+        "tooSoonQuantity": 2290,
+        "expiredLots": 1,
+        "expiredQuantity": 1766
+      },
+      "skippedLots": [
+        {
+          "lotId": "e8df585d-7a65-4cfa-8c0c-ad79a49d7bdd",
+          "locationId": "LOC-WARE-001",
+          "quantity": 1766,
+          "expirationDate": "2026-11-30",
+          "daysRemaining": -11,
+          "reason": "expired"
+        },
+        {
+          "lotId": "0e501ed1-9ac9-4071-8f08-b0a4ff1d3bde",
+          "locationId": "LOC-WARE-001",
+          "quantity": 1190,
+          "expirationDate": "2026-12-15",
+          "daysRemaining": 4,
+          "reason": "expiring_within_min_shelf_window"
+        },
+        {
+          "lotId": "6858dddc-0d51-406c-b3a9-358ab92b4e80",
+          "locationId": "LOC-WARE-001",
+          "quantity": 1100,
+          "expirationDate": "2026-12-26",
+          "daysRemaining": 15,
+          "reason": "expiring_within_min_shelf_window"
+        }
+      ],
+      "source": "InterSystems IRIS ObjectScript (CrunchCo.Util.FefoUtil)",
+      "usedInBaskets": [
+        {
+          "basketId": "PROD001",
+          "basketName": "Classic Holiday Cookie Basket",
+          "qtyPerBasket": 1.0
+        },
+        {
+          "basketId": "PROD002",
+          "basketName": "Peppermint Lovers Basket",
+          "qtyPerBasket": 1.0
+        },
+        {
+          "basketId": "PROD003",
+          "basketName": "Chocolate Deluxe Basket",
+          "qtyPerBasket": 1.0
+        },
+        {
+          "basketId": "PROD004",
+          "basketName": "Gingerbread House Kit Basket",
+          "qtyPerBasket": 1.0
+        },
+        {
+          "basketId": "PROD005",
+          "basketName": "Nutcracker Nut Sampler",
+          "qtyPerBasket": 1.0
+        },
+        {
+          "basketId": "PROD006",
+          "basketName": "Fireside Snack Box",
+          "qtyPerBasket": 1.0
+        },
+        {
+          "basketId": "PROD007",
+          "basketName": "Winter Wonderland Grand Basket",
+          "qtyPerBasket": 1.0
+        },
+        {
+          "basketId": "PROD008",
+          "basketName": "Office Party Sharing Tray",
+          "qtyPerBasket": 1.0
+        }
+      ]
+    }
+  },
+  "generatedFrom": "InterSystems SCO Community Edition 2026.1-1.7.3 (namespace SC)"
+}
