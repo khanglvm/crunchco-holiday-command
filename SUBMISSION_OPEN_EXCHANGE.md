@@ -11,7 +11,7 @@ CrunchCo Holiday Command is an open-source supply chain operations suite for Int
 
 Live interactive demo: https://khanglvm.github.io/crunchco-holiday-command/
 
-Demo video (32 seconds, 1080p): https://khanglvm.github.io/crunchco-holiday-command/demo-walkthrough.mp4
+Demo video (62 seconds, 1080p, narrated): https://khanglvm.github.io/crunchco-holiday-command/demo-walkthrough.mp4
 
 Four modules run together in one IPM package:
 

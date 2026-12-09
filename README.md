@@ -6,7 +6,7 @@ CrunchCo Holiday Command is an open-source supply chain operations suite for Int
 
 Live interactive demo: https://khanglvm.github.io/crunchco-holiday-command/
 
-Demo video (32 seconds, 1080p): https://khanglvm.github.io/crunchco-holiday-command/demo-walkthrough.mp4
+Demo video (62 seconds, 1080p, narrated): https://khanglvm.github.io/crunchco-holiday-command/demo-walkthrough.mp4
 
 Four modules run together in one IPM package:
 
@@ -34,7 +34,7 @@ Official InterSystems Holiday Rush Supply Chain Technology Bonus claims (only ve
 | Complete the Survey | Pending contest survey submission. | |
 | First Article on Developer Community | Draft prepared at `docs/COMMUNITY_ARTICLE.md`; pending publication on `community.intersystems.com`. | |
 | Second Article on Developer Community | Not claimed. | |
-| Video | 32-second 1080p walkthrough of Sam's Monday-morning workflow at https://khanglvm.github.io/crunchco-holiday-command/demo-walkthrough.mp4 (`docs/demo-walkthrough.mp4`). | + |
+| Video | 62-second 1080p narrated product demo film covering Sam's Monday-morning workflow, FEFO REST API, Supplier OTD Cube, Harrisburg storm humidity pipeline, and Docker/IPM deployment at https://khanglvm.github.io/crunchco-holiday-command/demo-walkthrough.mp4 (`docs/demo-walkthrough.mp4`). | + |
 
 ## InterSystems IRIS and SCO technology inventory
 
