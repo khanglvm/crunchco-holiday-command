@@ -1,0 +1,23 @@
+    zn "%SYS"
+    Do ##class(Security.Users).UnExpireUserPasswords("*")
+    Set tSc = ##class(Security.Users).Get("SuperUser", .tUserProps)
+    If $$$ISOK(tSc) {
+        Set tUserProps("ChangePassword") = 0
+        Set tUserProps("Enabled") = 1
+        Do ##class(Security.Users).Modify("SuperUser", .tUserProps)
+    }
+
+    Kill tAppProps
+    Set tAppProps("NameSpace") = "SC"
+    Set tAppProps("DispatchClass") = "CrunchCo.API.Rest"
+    Set tAppProps("AutheEnabled") = 96
+    Set tAppProps("MatchRoles") = ":%All"
+    Set tAppProps("Enabled") = 1
+    Set tAppProps("Recurse") = 1
+    Set tAppProps("CookiePath") = "/api/crunchco/v1/"
+    If ##class(Security.Applications).Exists("/api/crunchco/v1") {
+        Do ##class(Security.Applications).Modify("/api/crunchco/v1", .tAppProps)
+    } Else {
+        Do ##class(Security.Applications).Create("/api/crunchco/v1", .tAppProps)
+    }
+    halt

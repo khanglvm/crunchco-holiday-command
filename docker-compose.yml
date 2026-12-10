@@ -2,7 +2,7 @@ services:
   sco:
     build: .
     hostname: sco
-    command: --check-caps false -a "/bin/sh -c 'iris session IRIS < /opt/crunchco/iris.script'"
+    command: --check-caps false -a "/bin/sh -c 'iris session IRIS < /opt/crunchco/iris-boot.script'"
     ports:
       - "1972:1972"
     volumes:

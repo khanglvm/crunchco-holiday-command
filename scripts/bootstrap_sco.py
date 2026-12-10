@@ -107,11 +107,16 @@ class ScoClient:
             rel = f.relative_to(src_dir).as_posix()
             doc = rel.replace("/", ".")
             lines = f.read_text(encoding="utf-8").splitlines()
-            st, res = self.req(
-                "PUT",
-                f"/api/atelier/v1/{self.ns}/doc/{doc}?ignoreConflict=1",
-                body={"enc": False, "content": lines},
-            )
+            st, res = 0, ""
+            for attempt in range(4):
+                st, res = self.req(
+                    "PUT",
+                    f"/api/atelier/v1/{self.ns}/doc/{doc}?ignoreConflict=1",
+                    body={"enc": False, "content": lines},
+                )
+                if st != 423:
+                    break
+                time.sleep(2)
             print(f"[atelier] PUT {doc} -> HTTP {st}")
             if st in (200, 201):
                 doc_names.append(doc)
