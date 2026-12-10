@@ -69,9 +69,9 @@ class ScoClient:
         raise RuntimeError(f"SCO did not become ready at {self.base_url} within {timeout_s}s")
 
     def verify_auth(self, auto_unexpire: bool = True):
-        st, _ = self.req("GET", f"/api/atelier/v1/{self.ns}/")
+        st, _ = self.req("GET", "/api/atelier/")
         if st == 200:
-            print(f"[auth] Authenticated to /api/atelier/v1/{self.ns}/ as {self.user}")
+            print(f"[auth] Authenticated to /api/atelier/ as {self.user}")
             return True
         if st == 401 and auto_unexpire:
             print("[auth] HTTP 401 on Atelier (likely expired SuperUser password on stock IRIS container); attempting docker compose unexpire...")
@@ -88,14 +88,14 @@ class ScoClient:
                     timeout=30,
                 )
                 time.sleep(1)
-                st2, _ = self.req("GET", f"/api/atelier/v1/{self.ns}/")
+                st2, _ = self.req("GET", "/api/atelier/")
                 if st2 == 200:
                     print(f"[auth] Unexpire succeeded; authenticated as {self.user}")
                     return True
             except Exception:
                 pass
         raise RuntimeError(
-            f"Authentication failed on /api/atelier/v1/{self.ns}/ (HTTP {st}) for user '{self.user}'. "
+            f"Authentication failed on /api/atelier/ (HTTP {st}) for user '{self.user}'. "
             "Rebuild with `docker compose up -d --build` (which runs iris.script to unexpire SuperUser) "
             "or run: docker compose exec sco iris session IRIS -U %SYS '##class(Security.Users).UnExpireUserPasswords(\"*\")'"
         )
