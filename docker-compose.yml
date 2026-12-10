@@ -1,12 +1,14 @@
 services:
   sco:
-    image: containers.intersystems.com/intersystems/supplychainorchestrator-community:2026.1-1.7.3
+    build: .
     hostname: sco
+    command: --check-caps false -a "/bin/sh -c 'iris session IRIS < /opt/crunchco/iris.script'"
     ports:
       - "1972:1972"
     volumes:
       - ./external:/external
       - ./bonus-dataset:/external/humidity-inbox:ro
+      - ./dataset:/opt/crunchco/dataset:ro
       - ./src:/opt/crunchco/src:ro
       - ./module.xml:/opt/crunchco/module.xml:ro
     environment:
@@ -35,12 +37,12 @@ services:
       - "8080:8080"
     environment:
       - SCO_BASE_URL=http://webgateway:80
-      - SCO_USER=superuser
+      - SCO_USER=SuperUser
       - SCO_PASS=SYS
       - SCO_NAMESPACE=SC
       - CRUNCHCO_DATASET_DIR=/dataset
     volumes:
       - .:/app:ro
-      - ../starter/dataset:/dataset:ro
+      - ./dataset:/dataset:ro
     depends_on:
       - webgateway

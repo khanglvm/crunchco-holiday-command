@@ -3,7 +3,7 @@
   <Document name="crunchco-holiday-command.ZPM">
     <Module>
       <Name>crunchco-holiday-command</Name>
-      <Version>1.0.0</Version>
+      <Version>1.1.0</Version>
       <Description>CrunchCo Holiday Rush Supply Chain Command Center for InterSystems Supply Chain Orchestrator (Supplier OTD Cube &amp; KPIs, Next-Expiring FEFO REST API, Harrisburg Weather Humidity Alerts &amp; SCO Issues, and Monday-Morning Warehouse Dashboard).</Description>
       <Packaging>module</Packaging>
       <SourcesRoot>src</SourcesRoot>

@@ -107,10 +107,10 @@ python3 scripts/generate_storm_dataset.py
 ### 3. Start InterSystems SCO Community Edition
 
 ```bash
-docker compose up -d
+docker compose up -d --build
 ```
 
-Wait roughly 45 seconds for IRIS to finish startup, load the 17 CrunchCo CSVs via `##class(SC.Core.Util.DataLoader).LoadData(...)`, then upload and compile all 8 ObjectScript classes, register the 3 Business KPIs, and ingest the 72-hour storm readings:
+The included `Dockerfile` and `iris.script` automatically un-expire the default `SuperUser`/`SYS` password, register the `/api/crunchco/v1` REST web application, and compile all 8 ObjectScript classes into namespace `SC`. Wait roughly 45 seconds for IRIS to finish startup, then run `bootstrap_sco.py` to upload/compile classes via Atelier, register the 3 Business KPIs, and ingest the 72-hour storm readings:
 
 ```bash
 python3 scripts/bootstrap_sco.py --base-url http://localhost:52773 --user SuperUser --password SYS --namespace SC

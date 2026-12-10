@@ -20,7 +20,14 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_DATASET = Path(os.environ.get("CRUNCHCO_DATASET_DIR", str(ROOT.parent / "starter" / "dataset")))
+_LOCAL_DATASET = ROOT / "dataset"
+_FALLBACK_DATASET = ROOT.parent / "starter" / "dataset"
+DEFAULT_DATASET = Path(
+    os.environ.get(
+        "CRUNCHCO_DATASET_DIR",
+        str(_LOCAL_DATASET if _LOCAL_DATASET.exists() else _FALLBACK_DATASET),
+    )
+)
 BONUS_DIR = ROOT / "bonus-dataset"
 WEB_DIR = ROOT / "web"
 

@@ -1,0 +1,42 @@
+name: Docker SCO End-to-End Verify
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  verify-sco-stack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run standalone unit tests against bundled dataset
+        run: python3 tests/test_crunchco.py
+
+      - name: Start full SCO + WebGateway + Command UI stack
+        run: |
+          mkdir -p external webgateway/durable
+          chmod -R 777 external webgateway/durable
+          docker compose up -d --build
+
+      - name: Run bootstrap_sco.py with exact moderator command
+        run: |
+          python3 scripts/bootstrap_sco.py \
+            --base-url http://localhost:52773 \
+            --user SuperUser \
+            --password SYS \
+            --namespace SC \
+            --wait 180 \
+            --no-auto-unexpire
+
+      - name: Verify live REST endpoints and Command UI
+        run: |
+          curl -fsS -u "SuperUser:SYS" "http://localhost:52773/api/crunchco/v1/health" | tee /dev/stderr | grep -q '"status":"ok"'
+          curl -fsS -u "SuperUser:SYS" "http://localhost:52773/api/crunchco/v1/humidity/latest" | grep -q '"readings"'
+          curl -fsS "http://localhost:8080/api/health" | grep -q '"status": "ok"'
+          curl -fsS "http://localhost:8080/api/dashboard/summary?asOf=2026-12-11&minShelfDays=21" | grep -q '"totalSalesOrders": 3620'
+
+      - name: Dump container logs on failure
+        if: failure()
+        run: docker compose logs --tail=100
